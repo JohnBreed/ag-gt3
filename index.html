@@ -344,7 +344,7 @@
 
     <section id="map">
       <h2>Voyage map</h2>
-      <p class="caption">The solid line is the AIS track since leaving Bremerhaven. The first dashed line is VesselFinder's predicted path to Gothenburg. The second dashed line follows Höegh's published voyage 129 schedule — Gothenburg, Zeebrugge, Southampton, Santander, Port Elizabeth, Durban and Fremantle — then a short hop from Fremantle to Sausageworx Garage in Burswood. The faint line east of Fremantle is the ship continuing to Melbourne, Port Kembla and Auckland after the car is discharged. The silver 911 marks the current position of the GT3 on Höegh Tokyo. The oil-can marks someone waiting in Perth, and the workshop badge marks Sausageworx Garage, Burswood. Click a marker or a port for details.</p>
+      <p class="caption">The solid line is the AIS track since leaving Bremerhaven. The first dashed line is VesselFinder's predicted path to Gothenburg. The second dashed line follows Höegh's published voyage 129 schedule — Gothenburg, Zeebrugge, Southampton, Santander, Port Elizabeth, Durban and Fremantle — then a short hop from Fremantle to Sausageworx Garage in Burswood. The silver 911 marks the current position of the GT3 on Höegh Tokyo. The oil-can marks someone waiting in Perth, and the workshop badge marks Sausageworx Garage, Burswood. Click a marker or a port for details.</p>
       <div class="map-toolbar">
         <div class="seg" role="group" aria-label="Map extent">
           <button type="button" id="btn-voyage" aria-pressed="true">Full voyage</button>
@@ -358,7 +358,6 @@
         <span><i class="track"></i>AIS track since leaving Bremerhaven</span>
         <span><i class="pred"></i>Predicted path to Gothenburg</span>
         <span><i class="onw"></i>Höegh published schedule (voyage 129)</span>
-        <span><i class="cont"></i>Ship continues after Fremantle</span>
       </div>
       <div class="map-wrap" id="map-wrap">
         <svg id="voyage-map" viewBox="0 0 1280 680" width="1280" height="680" role="img" aria-label="Map of Höegh Tokyo from Europe to Fremantle, with the AIS track and Höegh published voyage 129 schedule"></svg>
@@ -388,7 +387,6 @@
             <tr><td>Port Elizabeth</td><td>26–28 Dec 2026</td><td>Höegh published schedule, voyage 129. Window spans both Höegh schedule systems, which differ by a day.</td></tr>
             <tr><td>Durban</td><td>28 Dec 2026–1 Jan 2027</td><td>Höegh published schedule, voyage 129. Window spans both Höegh schedule systems, which differ by a day.</td></tr>
             <tr><td>Fremantle ETA</td><td>13 Jan 2027</td><td>Cargo-record ETA. Höegh sailing-schedule window 12–16 Jan 2027. The car leaves the ship here.</td></tr>
-            <tr><td>Melbourne, Port Kembla, Auckland</td><td>19–29 Jan 2027</td><td>Ship continues after the car is discharged at Fremantle. Höegh windows: Melbourne 19–22 Jan, Port Kembla 22–25 Jan, Auckland 27–29 Jan.</td></tr>
             <tr><td>Sausageworx Garage, Burswood</td><td>After discharge</td><td>Final destination after the ship arrives at Fremantle.</td></tr>
           </tbody>
         </table>
@@ -527,7 +525,7 @@
     const MAP_W = 1280, MAP_H = 680, PAD = 18;
     const VIEWS = {
       northsea: { lonMin: -2.2, lonMax: 13.4, latMin: 50.55, latMax: 58.95, projection: "mercator" },
-      voyage: { lonMin: -28, lonMax: 178, latMin: -45, latMax: 64, projection: "equirectangular" }
+      voyage: { lonMin: -28, lonMax: 128, latMin: -40, latMax: 64, projection: "equirectangular" }
     };
     const OFFSETS = {
       john: { dx: -48, dy: -56 },
@@ -613,18 +611,6 @@
         "stroke-width": (0.7 / scale).toFixed(3)
       }, g);
 
-      if (voyage.routes.ship_continues && voyage.routes.ship_continues.points) {
-        el("path", {
-          d: linePath(voyage.routes.ship_continues.points, view),
-          fill: "none",
-          stroke: "#6e6c66",
-          "stroke-width": (1.6 / scale).toFixed(3),
-          "stroke-dasharray": (5 / scale) + " " + (7 / scale),
-          "stroke-linecap": "round",
-          "stroke-linejoin": "round",
-          opacity: "0.55"
-        }, g);
-      }
       el("path", {
         d: linePath(voyage.routes.onward_to_fremantle.points, view),
         fill: "none",
@@ -702,13 +688,6 @@
           "font-family": "ui-sans-serif, system-ui, sans-serif", "font-size": 11
         }, g);
         t2.textContent = "Cape of Good Hope";
-        const cont = project(132, -39.5, view);
-        const t3 = el("text", {
-          x: cont.x, y: cont.y, fill: "#6e6c66",
-          "font-family": "ui-sans-serif, system-ui, sans-serif", "font-size": 11,
-          opacity: "0.7"
-        }, g);
-        t3.textContent = "Ship continues after Fremantle";
       }
 
       function placeIcon(id, lat, lon, href, size, label, labelAlign) {
