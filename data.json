@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-29T02:18:57Z",
-  "as_of_perth": "29 Nov 2026, 10:18am AWST",
+  "as_of_utc": "2026-11-29T06:26:18Z",
+  "as_of_perth": "29 Nov 2026, 2:26pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-11-29T02:18:57Z",
-    "perth": "29 Nov 2026, 10:18am AWST",
-    "lat": 57.314097,
-    "lon": 8.228608,
-    "cog": 53.7,
-    "sog_kn": 9.1,
+    "ts_utc": "2026-11-29T06:26:18Z",
+    "perth": "29 Nov 2026, 2:26pm AWST",
+    "lat": 57.642162,
+    "lon": 9.177642,
+    "cog": 54.0,
+    "sog_kn": 8.7,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "Skagerrak",
+    "area": "Skagerrak, approaching Gothenburg",
     "destination_ais": "DEBRV > SEGOT",
     "destination_name": "Gothenburg",
     "destination_locode": "SEGOT"
@@ -3112,9 +3112,217 @@
         {
           "lat": 57.314097,
           "lon": 8.228608
+        },
+        {
+          "lat": 57.315875,
+          "lon": 8.233065
+        },
+        {
+          "lat": 57.323283,
+          "lon": 8.252005
+        },
+        {
+          "lat": 57.33059,
+          "lon": 8.270793
+        },
+        {
+          "lat": 57.337968,
+          "lon": 8.28934
+        },
+        {
+          "lat": 57.345428,
+          "lon": 8.307962
+        },
+        {
+          "lat": 57.353007,
+          "lon": 8.32722
+        },
+        {
+          "lat": 57.360082,
+          "lon": 8.345353
+        },
+        {
+          "lat": 57.367383,
+          "lon": 8.363882
+        },
+        {
+          "lat": 57.37498,
+          "lon": 8.383308
+        },
+        {
+          "lat": 57.382355,
+          "lon": 8.402102
+        },
+        {
+          "lat": 57.389473,
+          "lon": 8.420362
+        },
+        {
+          "lat": 57.396705,
+          "lon": 8.43955
+        },
+        {
+          "lat": 57.404497,
+          "lon": 8.459953
+        },
+        {
+          "lat": 57.41098,
+          "lon": 8.478038
+        },
+        {
+          "lat": 57.417858,
+          "lon": 8.497808
+        },
+        {
+          "lat": 57.424942,
+          "lon": 8.517758
+        },
+        {
+          "lat": 57.432082,
+          "lon": 8.53766
+        },
+        {
+          "lat": 57.439278,
+          "lon": 8.557472
+        },
+        {
+          "lat": 57.44687,
+          "lon": 8.578942
+        },
+        {
+          "lat": 57.45383,
+          "lon": 8.598393
+        },
+        {
+          "lat": 57.461032,
+          "lon": 8.61865
+        },
+        {
+          "lat": 57.468272,
+          "lon": 8.639275
+        },
+        {
+          "lat": 57.474567,
+          "lon": 8.657138
+        },
+        {
+          "lat": 57.481508,
+          "lon": 8.676528
+        },
+        {
+          "lat": 57.487883,
+          "lon": 8.694815
+        },
+        {
+          "lat": 57.489622,
+          "lon": 8.699737
+        },
+        {
+          "lat": 57.494415,
+          "lon": 8.713482
+        },
+        {
+          "lat": 57.500848,
+          "lon": 8.732023
+        },
+        {
+          "lat": 57.50697,
+          "lon": 8.750857
+        },
+        {
+          "lat": 57.513093,
+          "lon": 8.769923
+        },
+        {
+          "lat": 57.519042,
+          "lon": 8.789038
+        },
+        {
+          "lat": 57.524852,
+          "lon": 8.809172
+        },
+        {
+          "lat": 57.530213,
+          "lon": 8.82805
+        },
+        {
+          "lat": 57.536075,
+          "lon": 8.848787
+        },
+        {
+          "lat": 57.541252,
+          "lon": 8.867465
+        },
+        {
+          "lat": 57.546527,
+          "lon": 8.886043
+        },
+        {
+          "lat": 57.552268,
+          "lon": 8.90565
+        },
+        {
+          "lat": 57.558033,
+          "lon": 8.925325
+        },
+        {
+          "lat": 57.563382,
+          "lon": 8.94396
+        },
+        {
+          "lat": 57.568753,
+          "lon": 8.962475
+        },
+        {
+          "lat": 57.574728,
+          "lon": 8.981882
+        },
+        {
+          "lat": 57.581142,
+          "lon": 9.001858
+        },
+        {
+          "lat": 57.5873,
+          "lon": 9.020758
+        },
+        {
+          "lat": 57.593777,
+          "lon": 9.040215
+        },
+        {
+          "lat": 57.600227,
+          "lon": 9.0599
+        },
+        {
+          "lat": 57.60693,
+          "lon": 9.080008
+        },
+        {
+          "lat": 57.613498,
+          "lon": 9.098627
+        },
+        {
+          "lat": 57.620092,
+          "lon": 9.11754
+        },
+        {
+          "lat": 57.626675,
+          "lon": 9.136518
+        },
+        {
+          "lat": 57.633538,
+          "lon": 9.154922
+        },
+        {
+          "lat": 57.640547,
+          "lon": 9.173378
+        },
+        {
+          "lat": 57.642162,
+          "lon": 9.177642
         }
       ],
-      "distance_nm": 678.1
+      "distance_nm": 714.6
     },
     "to_next_port": {
       "label": "Predicted path to Gothenburg",
@@ -3122,12 +3330,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 57.314097,
-          "lon": 8.228608
-        },
-        {
-          "lat": 57.703223,
-          "lon": 9.952592
+          "lat": 57.642162,
+          "lon": 9.177642
         },
         {
           "lat": 57.769202,
@@ -3162,7 +3366,7 @@
           "lon": 11.95224
         }
       ],
-      "distance_nm": 127.5
+      "distance_nm": 92.2
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -3429,10 +3633,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 678.1,
-    "remaining_nm": 12571.2,
-    "total_nm": 13249.3,
-    "progress_pct": 5.1,
+    "travelled_nm": 714.6,
+    "remaining_nm": 12535.9,
+    "total_nm": 13250.5,
+    "progress_pct": 5.4,
     "days_to_fremantle": 45,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Gothenburg and H\u00f6egh's published voyage 129 schedule from Gothenburg to Fremantle, then a short hop to Burswood."
