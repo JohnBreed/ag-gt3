@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-30T06:18:05Z",
-  "as_of_perth": "30 Nov 2026, 2:18pm AWST",
+  "as_of_utc": "2026-11-30T12:27:25Z",
+  "as_of_perth": "30 Nov 2026, 8:27pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -24,8 +24,8 @@
     "load_port_code": "DEBRV",
     "discharge_port": "Fremantle",
     "discharge_port_code": "AUFRE",
-    "fremantle_eta": "2027-01-13",
-    "fremantle_eta_label": "13 Jan 2027",
+    "fremantle_eta": "2027-01-12",
+    "fremantle_eta_label": "12 Jan 2027",
     "porsche_milestone": "6 of 8, left the port of shipment",
     "porsche_milestone_date": "2026-11-25"
   },
@@ -42,11 +42,11 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-11-30T06:18:05Z",
-    "perth": "30 Nov 2026, 2:18pm AWST",
-    "lat": 57.689355,
-    "lon": 11.866775,
-    "cog": 99.4,
+    "ts_utc": "2026-11-30T12:27:25Z",
+    "perth": "30 Nov 2026, 8:27pm AWST",
+    "lat": 57.689343,
+    "lon": 11.866765,
+    "cog": 110.5,
     "sog_kn": 0.0,
     "source": "vesselfinder_ml",
     "status": "Moored",
@@ -119,15 +119,15 @@
       "lon": 11.95224,
       "locode": "SEGOT",
       "role": "current",
-      "eta": "2026-11-30",
+      "eta": "2026-11-29",
       "etd": "2026-11-30",
       "date_label": "Arrived 30 Nov",
-      "detail": "Arrived 30 Nov 2026, 3:24am AWST. Moored at Gothenburg. H\u00f6egh published call, Arrived 30 Nov (same-day).",
+      "detail": "Arrived 30 Nov 2026, 3:24am AWST. Moored at Gothenburg. H\u00f6egh published call, 29\u201330 Nov (same-day).",
       "source": "H\u00f6egh sailing schedule, voyage 129, and AIS",
       "label_anchor": "start",
       "label_dx": 9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-11-30",
+      "hoegh_api_eta": "2026-11-29",
       "hoegh_api_etd": "2026-11-30"
     },
     {
@@ -137,15 +137,15 @@
       "lon": 3.207,
       "locode": "BEZEE",
       "role": "scheduled",
-      "eta": "2026-12-03",
+      "eta": "2026-12-02",
       "etd": "2026-12-05",
-      "date_label": "3\u20135 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. ETA 3 Dec 2026, ETD 5 Dec 2026. The ship skipped Zeebrugge on the way north from Bremerhaven; this is the later scheduled call after Gothenburg.",
+      "date_label": "2\u20135 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. ETA 2 Dec 2026, ETD 5 Dec 2026. The ship skipped Zeebrugge on the way north from Bremerhaven; this is the later scheduled call after Gothenburg.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 10,
       "label_dy": 16,
-      "hoegh_api_eta": "2026-12-03",
+      "hoegh_api_eta": "2026-12-02",
       "hoegh_api_etd": "2026-12-05"
     },
     {
@@ -155,16 +155,16 @@
       "lon": -1.3968,
       "locode": "GBSOU",
       "role": "scheduled",
-      "eta": "2026-12-07",
-      "etd": "2026-12-08",
-      "date_label": "7\u20138 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. ETA 7 Dec 2026, ETD 8 Dec 2026.",
+      "eta": "2026-12-06",
+      "etd": "2026-12-07",
+      "date_label": "6\u20137 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. ETA 6 Dec 2026, ETD 7 Dec 2026.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 14,
-      "hoegh_api_eta": "2026-12-07",
-      "hoegh_api_etd": "2026-12-08"
+      "hoegh_api_eta": "2026-12-06",
+      "hoegh_api_etd": "2026-12-07"
     },
     {
       "id": "santander",
@@ -173,16 +173,16 @@
       "lon": -3.8044,
       "locode": "ESSDR",
       "role": "scheduled",
-      "eta": "2026-12-10",
-      "etd": "2026-12-10",
-      "date_label": "10 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Same-day call, 10 Dec 2026.",
+      "eta": "2026-12-09",
+      "etd": "2026-12-09",
+      "date_label": "9 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. Same-day call, 9 Dec 2026.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-10",
-      "hoegh_api_etd": "2026-12-10"
+      "hoegh_api_eta": "2026-12-09",
+      "hoegh_api_etd": "2026-12-09"
     },
     {
       "id": "port_elizabeth",
@@ -191,16 +191,16 @@
       "lon": 25.619,
       "locode": "ZAPLZ",
       "role": "scheduled",
-      "eta": "2026-12-26",
-      "etd": "2026-12-28",
-      "date_label": "26\u201328 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Window 26\u201328 Dec 2026 (H\u00f6egh's website API and legacy schedule differ by one day).",
+      "eta": "2026-12-25",
+      "etd": "2026-12-26",
+      "date_label": "25\u201326 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. Window 25\u201326 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-26",
-      "hoegh_api_etd": "2026-12-27"
+      "hoegh_api_eta": "2026-12-25",
+      "hoegh_api_etd": "2026-12-26"
     },
     {
       "id": "durban",
@@ -209,16 +209,16 @@
       "lon": 31.025,
       "locode": "ZADUR",
       "role": "scheduled",
-      "eta": "2026-12-28",
-      "etd": "2027-01-01",
-      "date_label": "28 Dec\u20131 Jan",
-      "detail": "H\u00f6egh published schedule, voyage 129. Window 28 Dec 2026 to 1 Jan 2027 (H\u00f6egh's website API and legacy schedule differ by one day).",
+      "eta": "2026-12-27",
+      "etd": "2026-12-30",
+      "date_label": "27\u201330 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. Window 27\u201330 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-28",
-      "hoegh_api_etd": "2026-12-31"
+      "hoegh_api_eta": "2026-12-27",
+      "hoegh_api_etd": "2026-12-30"
     },
     {
       "id": "fremantle",
@@ -227,16 +227,16 @@
       "lon": 115.75,
       "locode": "AUFRE",
       "role": "discharge",
-      "eta": "2027-01-13",
-      "etd": "2027-01-16",
-      "date_label": "13 Jan (cargo ETA)",
-      "detail": "H\u00f6egh discharge port. Cargo-record ETA 13 Jan 2027. H\u00f6egh sailing-schedule window 12\u201316 Jan 2027. The car leaves the ship here.",
+      "eta": "2027-01-12",
+      "etd": "2027-01-14",
+      "date_label": "12 Jan (cargo ETA)",
+      "detail": "H\u00f6egh discharge port. Cargo-record ETA 12 Jan 2027. H\u00f6egh sailing-schedule window 11\u201314 Jan. The car leaves the ship here.",
       "source": "H\u00f6egh cargo record (ETA) and sailing schedule (window)",
       "label_anchor": "end",
       "label_dx": -12,
       "label_dy": -20,
-      "hoegh_api_eta": "2027-01-12",
-      "hoegh_api_etd": "2027-01-15"
+      "hoegh_api_eta": "2027-01-11",
+      "hoegh_api_etd": "2027-01-14"
     }
   ],
   "routes": {
@@ -3969,8 +3969,8 @@
           "lon": 11.866745
         },
         {
-          "lat": 57.689355,
-          "lon": 11.866775
+          "lat": 57.689343,
+          "lon": 11.866765
         }
       ],
       "distance_nm": 809.6
@@ -3981,8 +3981,8 @@
       "source": "Ship is moored at Gothenburg; predicted approach path no longer used",
       "points": [
         {
-          "lat": 57.689355,
-          "lon": 11.866775
+          "lat": 57.689343,
+          "lon": 11.866765
         }
       ],
       "distance_nm": 0.0
@@ -4256,7 +4256,7 @@
     "remaining_nm": 12443.7,
     "total_nm": 13253.3,
     "progress_pct": 6.1,
-    "days_to_fremantle": 44,
+    "days_to_fremantle": 43,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Gothenburg and H\u00f6egh's published voyage 129 schedule from Gothenburg to Fremantle, then a short hop to Burswood."
   },
