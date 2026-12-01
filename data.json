@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-30T12:27:25Z",
-  "as_of_perth": "30 Nov 2026, 8:27pm AWST",
+  "as_of_utc": "2026-12-01T00:21:53Z",
+  "as_of_perth": "1 Dec 2026, 8:21am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,31 +42,28 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-11-30T12:27:25Z",
-    "perth": "30 Nov 2026, 8:27pm AWST",
-    "lat": 57.689343,
-    "lon": 11.866765,
-    "cog": 110.5,
-    "sog_kn": 0.0,
+    "ts_utc": "2026-12-01T00:21:53Z",
+    "perth": "1 Dec 2026, 8:21am AWST",
+    "lat": 57.82095,
+    "lon": 9.99197,
+    "cog": 269.2,
+    "sog_kn": 15.4,
     "source": "vesselfinder_ml",
-    "status": "Moored",
-    "area": "Gothenburg",
-    "destination_ais": "DEBRV > SEGOT",
-    "destination_name": "Gothenburg",
-    "destination_locode": "SEGOT"
+    "status": "Under way",
+    "area": "Skagerrak, westbound for Zeebrugge",
+    "destination_ais": "SEGOT>BEZEE",
+    "destination_name": "Zeebrugge",
+    "destination_locode": "BEZEE"
   },
   "next_port": {
-    "name": "Gothenburg",
-    "locode": "SEGOT",
-    "lat": 57.69447,
-    "lon": 11.95224,
-    "eta_utc": "2026-11-29T19:24:12Z",
-    "eta_perth": "Arrived 30 Nov 2026, 3:24am AWST",
+    "name": "Zeebrugge",
+    "locode": "BEZEE",
+    "lat": 51.331,
+    "lon": 3.207,
+    "eta_utc": "2026-12-02T07:00:00Z",
+    "eta_perth": "2 Dec 2026, 3:00pm AWST",
     "confirmed": true,
-    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3), 27 Nov 2026",
-    "arrived": true,
-    "ata_utc": "2026-11-29T19:24:12Z",
-    "ata_perth": "30 Nov 2026, 3:24am AWST"
+    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)"
   },
   "previous_ais_destination": {
     "name": "Zeebrugge",
@@ -118,11 +115,11 @@
       "lat": 57.69447,
       "lon": 11.95224,
       "locode": "SEGOT",
-      "role": "current",
+      "role": "prior_ship_call",
       "eta": "2026-11-29",
       "etd": "2026-11-30",
-      "date_label": "Arrived 30 Nov",
-      "detail": "Arrived 30 Nov 2026, 3:24am AWST. Moored at Gothenburg. H\u00f6egh published call, 29\u201330 Nov (same-day).",
+      "date_label": "Sailed 1 Dec",
+      "detail": "Arrived 30 Nov 2026, 3:24am AWST. Sailed 1 Dec 2026, 3:45am AWST. H\u00f6egh published call was 29\u201330 Nov.",
       "source": "H\u00f6egh sailing schedule, voyage 129, and AIS",
       "label_anchor": "start",
       "label_dx": 9,
@@ -136,11 +133,11 @@
       "lat": 51.331,
       "lon": 3.207,
       "locode": "BEZEE",
-      "role": "scheduled",
+      "role": "next",
       "eta": "2026-12-02",
       "etd": "2026-12-05",
       "date_label": "2\u20135 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. ETA 2 Dec 2026, ETD 5 Dec 2026. The ship skipped Zeebrugge on the way north from Bremerhaven; this is the later scheduled call after Gothenburg.",
+      "detail": "H\u00f6egh published schedule, voyage 129, 2\u20135 Dec. AIS destination, ETA 2 Dec 2026, 3:00pm AWST.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 10,
@@ -3969,64 +3966,290 @@
           "lon": 11.866745
         },
         {
-          "lat": 57.689343,
-          "lon": 11.866765
+          "lat": 57.68798,
+          "lon": 11.8667
+        },
+        {
+          "lat": 57.686203,
+          "lon": 11.860835
+        },
+        {
+          "lat": 57.683828,
+          "lon": 11.843158
+        },
+        {
+          "lat": 57.680522,
+          "lon": 11.81532
+        },
+        {
+          "lat": 57.678782,
+          "lon": 11.781725
+        },
+        {
+          "lat": 57.676613,
+          "lon": 11.74893
+        },
+        {
+          "lat": 57.676775,
+          "lon": 11.714622
+        },
+        {
+          "lat": 57.667362,
+          "lon": 11.689913
+        },
+        {
+          "lat": 57.651957,
+          "lon": 11.690952
+        },
+        {
+          "lat": 57.634365,
+          "lon": 11.69049
+        },
+        {
+          "lat": 57.62147,
+          "lon": 11.67324
+        },
+        {
+          "lat": 57.607907,
+          "lon": 11.65349
+        },
+        {
+          "lat": 57.601678,
+          "lon": 11.632365
+        },
+        {
+          "lat": 57.600063,
+          "lon": 11.607862
+        },
+        {
+          "lat": 57.606372,
+          "lon": 11.586448
+        },
+        {
+          "lat": 57.612813,
+          "lon": 11.56115
+        },
+        {
+          "lat": 57.620673,
+          "lon": 11.527957
+        },
+        {
+          "lat": 57.630227,
+          "lon": 11.48963
+        },
+        {
+          "lat": 57.640927,
+          "lon": 11.452872
+        },
+        {
+          "lat": 57.651177,
+          "lon": 11.418973
+        },
+        {
+          "lat": 57.66263,
+          "lon": 11.38169
+        },
+        {
+          "lat": 57.67357,
+          "lon": 11.346317
+        },
+        {
+          "lat": 57.683628,
+          "lon": 11.313395
+        },
+        {
+          "lat": 57.694318,
+          "lon": 11.277757
+        },
+        {
+          "lat": 57.703988,
+          "lon": 11.24218
+        },
+        {
+          "lat": 57.713952,
+          "lon": 11.206972
+        },
+        {
+          "lat": 57.724832,
+          "lon": 11.169325
+        },
+        {
+          "lat": 57.736207,
+          "lon": 11.13277
+        },
+        {
+          "lat": 57.74638,
+          "lon": 11.100117
+        },
+        {
+          "lat": 57.758018,
+          "lon": 11.063892
+        },
+        {
+          "lat": 57.768892,
+          "lon": 11.031408
+        },
+        {
+          "lat": 57.779172,
+          "lon": 11.001948
+        },
+        {
+          "lat": 57.792523,
+          "lon": 10.9681
+        },
+        {
+          "lat": 57.808545,
+          "lon": 10.934893
+        },
+        {
+          "lat": 57.824365,
+          "lon": 10.904468
+        },
+        {
+          "lat": 57.840163,
+          "lon": 10.874243
+        },
+        {
+          "lat": 57.850245,
+          "lon": 10.841595
+        },
+        {
+          "lat": 57.854602,
+          "lon": 10.803118
+        },
+        {
+          "lat": 57.858055,
+          "lon": 10.762485
+        },
+        {
+          "lat": 57.860235,
+          "lon": 10.72066
+        },
+        {
+          "lat": 57.861837,
+          "lon": 10.681555
+        },
+        {
+          "lat": 57.863305,
+          "lon": 10.639505
+        },
+        {
+          "lat": 57.864638,
+          "lon": 10.5993
+        },
+        {
+          "lat": 57.866097,
+          "lon": 10.556348
+        },
+        {
+          "lat": 57.866842,
+          "lon": 10.517867
+        },
+        {
+          "lat": 57.86521,
+          "lon": 10.47509
+        },
+        {
+          "lat": 57.861092,
+          "lon": 10.437492
+        },
+        {
+          "lat": 57.854835,
+          "lon": 10.396927
+        },
+        {
+          "lat": 57.849047,
+          "lon": 10.359772
+        },
+        {
+          "lat": 57.842402,
+          "lon": 10.319585
+        },
+        {
+          "lat": 57.835093,
+          "lon": 10.285125
+        },
+        {
+          "lat": 57.828563,
+          "lon": 10.246812
+        },
+        {
+          "lat": 57.825337,
+          "lon": 10.20458
+        },
+        {
+          "lat": 57.822765,
+          "lon": 10.167537
+        },
+        {
+          "lat": 57.821352,
+          "lon": 10.124212
+        },
+        {
+          "lat": 57.82132,
+          "lon": 10.086203
+        },
+        {
+          "lat": 57.821177,
+          "lon": 10.045717
+        },
+        {
+          "lat": 57.821008,
+          "lon": 10.005568
+        },
+        {
+          "lat": 57.82095,
+          "lon": 9.99197
         }
       ],
-      "distance_nm": 809.6
+      "distance_nm": 877.6
     },
     "to_next_port": {
-      "label": "Alongside at Gothenburg",
+      "label": "Predicted path to Zeebrugge",
       "style": "dashed",
-      "source": "Ship is moored at Gothenburg; predicted approach path no longer used",
+      "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 57.689343,
-          "lon": 11.866765
+          "lat": 57.82095,
+          "lon": 9.99197
+        },
+        {
+          "lat": 57.33085,
+          "lon": 8.384706
+        },
+        {
+          "lat": 52.161037,
+          "lon": 3.36232
+        },
+        {
+          "lat": 52.07069,
+          "lon": 3.337799
+        },
+        {
+          "lat": 51.88125,
+          "lon": 3.278948
+        },
+        {
+          "lat": 51.3771,
+          "lon": 3.20519
+        },
+        {
+          "lat": 51.3581,
+          "lon": 3.19993
+        },
+        {
+          "lat": 51.331,
+          "lon": 3.207
         }
       ],
-      "distance_nm": 0.0
+      "distance_nm": 465.4
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
       "style": "dashed",
-      "source": "H\u00f6egh sailing schedule for voyage 129: Gothenburg, Zeebrugge, Southampton, Santander, Port Elizabeth, Durban and Fremantle, then a short hop to Sausageworx Garage, Burswood. Sea-lane via the English Channel, Bay of Biscay, West Africa and the Cape of Good Hope.",
-      "distance_nm": 12443.7,
+      "source": "H\u00f6egh sailing schedule for voyage 129 from Zeebrugge to Fremantle, then a short hop to Sausageworx Garage, Burswood. Sea-lane via the English Channel, Bay of Biscay, West Africa and the Cape of Good Hope.",
+      "distance_nm": 11888.2,
       "points": [
-        {
-          "lat": 57.69447,
-          "lon": 11.95224,
-          "note": "Gothenburg"
-        },
-        {
-          "lat": 57.75,
-          "lon": 11.55
-        },
-        {
-          "lat": 57.8,
-          "lon": 10.2,
-          "note": "North of Skagen"
-        },
-        {
-          "lat": 57.4,
-          "lon": 8.0
-        },
-        {
-          "lat": 56.5,
-          "lon": 6.2
-        },
-        {
-          "lat": 54.5,
-          "lon": 4.8
-        },
-        {
-          "lat": 52.5,
-          "lon": 3.0
-        },
-        {
-          "lat": 51.5,
-          "lon": 2.8
-        },
         {
           "lat": 51.331,
           "lon": 3.207,
@@ -4252,13 +4475,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 809.6,
-    "remaining_nm": 12443.7,
-    "total_nm": 13253.3,
-    "progress_pct": 6.1,
-    "days_to_fremantle": 43,
+    "travelled_nm": 877.6,
+    "remaining_nm": 12353.6,
+    "total_nm": 13231.2,
+    "progress_pct": 6.6,
+    "days_to_fremantle": 42,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Gothenburg and H\u00f6egh's published voyage 129 schedule from Gothenburg to Fremantle, then a short hop to Burswood."
+    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Zeebrugge and H\u00f6egh's published voyage 129 schedule from Zeebrugge to Fremantle, then a short hop to Burswood."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
@@ -4266,7 +4489,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "28 Nov 2026, about 3:00pm AWST",
+    "retrieved_perth": "1 Dec 2026, 8:22am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201316 Jan 2027."
   },
   "markers": {
