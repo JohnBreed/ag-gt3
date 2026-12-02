@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T02:20:08Z",
-  "as_of_perth": "2 Dec 2026, 10:20am AWST",
+  "as_of_utc": "2026-12-02T04:27:08Z",
+  "as_of_perth": "2 Dec 2026, 12:27pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-02T02:20:08Z",
-    "perth": "2 Dec 2026, 10:20am AWST",
-    "lat": 53.106228,
-    "lon": 4.253965,
-    "cog": 231.2,
-    "sog_kn": 14.6,
+    "ts_utc": "2026-12-02T04:27:08Z",
+    "perth": "2 Dec 2026, 12:27pm AWST",
+    "lat": 52.732917,
+    "lon": 3.644503,
+    "cog": 218.9,
+    "sog_kn": 15.3,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "North Sea, off the Belgian and Dutch coast, westbound for Zeebrugge",
+    "area": "North Sea, west of the Dutch coast, southbound for Zeebrugge",
     "destination_ais": "SEGOT>BEZEE",
     "destination_name": "Zeebrugge",
     "destination_locode": "BEZEE"
@@ -60,8 +60,8 @@
     "locode": "BEZEE",
     "lat": 51.331,
     "lon": 3.207,
-    "eta_utc": "2026-12-02T07:00:00Z",
-    "eta_perth": "2 Dec 2026, 3:00pm AWST",
+    "eta_utc": "2026-12-02T12:00:00Z",
+    "eta_perth": "2 Dec 2026, 8:00pm AWST",
     "confirmed": true,
     "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)"
   },
@@ -137,7 +137,7 @@
       "eta": "2026-12-02",
       "etd": "2026-12-05",
       "date_label": "2\u20135 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129, 2\u20135 Dec. AIS destination, ETA 2 Dec 2026, 3:00pm AWST.",
+      "detail": "H\u00f6egh published schedule, voyage 129, 2\u20135 Dec. AIS destination, ETA 2 Dec 2026, 8:00pm AWST.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 10,
@@ -5476,9 +5476,113 @@
         {
           "lat": 53.106228,
           "lon": 4.253965
+        },
+        {
+          "lat": 53.093638,
+          "lon": 4.227663
+        },
+        {
+          "lat": 53.081115,
+          "lon": 4.200933
+        },
+        {
+          "lat": 53.068937,
+          "lon": 4.174095
+        },
+        {
+          "lat": 53.056578,
+          "lon": 4.146492
+        },
+        {
+          "lat": 53.044265,
+          "lon": 4.119605
+        },
+        {
+          "lat": 53.032035,
+          "lon": 4.091428
+        },
+        {
+          "lat": 53.019903,
+          "lon": 4.063182
+        },
+        {
+          "lat": 53.00835,
+          "lon": 4.035842
+        },
+        {
+          "lat": 52.996657,
+          "lon": 4.008413
+        },
+        {
+          "lat": 52.98424,
+          "lon": 3.979103
+        },
+        {
+          "lat": 52.972088,
+          "lon": 3.953175
+        },
+        {
+          "lat": 52.956085,
+          "lon": 3.930935
+        },
+        {
+          "lat": 52.939537,
+          "lon": 3.909595
+        },
+        {
+          "lat": 52.922183,
+          "lon": 3.889592
+        },
+        {
+          "lat": 52.904188,
+          "lon": 3.869177
+        },
+        {
+          "lat": 52.88821,
+          "lon": 3.850515
+        },
+        {
+          "lat": 52.871588,
+          "lon": 3.828688
+        },
+        {
+          "lat": 52.85268,
+          "lon": 3.803773
+        },
+        {
+          "lat": 52.83717,
+          "lon": 3.783442
+        },
+        {
+          "lat": 52.82194,
+          "lon": 3.763275
+        },
+        {
+          "lat": 52.804495,
+          "lon": 3.740017
+        },
+        {
+          "lat": 52.787713,
+          "lon": 3.717587
+        },
+        {
+          "lat": 52.771972,
+          "lon": 3.696583
+        },
+        {
+          "lat": 52.755252,
+          "lon": 3.67426
+        },
+        {
+          "lat": 52.739872,
+          "lon": 3.653712
+        },
+        {
+          "lat": 52.732917,
+          "lon": 3.644503
         }
       ],
-      "distance_nm": 1234.2
+      "distance_nm": 1265.9
     },
     "to_next_port": {
       "label": "Predicted path to Zeebrugge",
@@ -5486,16 +5590,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 53.106228,
-          "lon": 4.253965
-        },
-        {
-          "lat": 53.10376,
-          "lon": 4.24882
-        },
-        {
-          "lat": 52.161037,
-          "lon": 3.36232
+          "lat": 52.732917,
+          "lon": 3.644503
         },
         {
           "lat": 52.07069,
@@ -5518,7 +5614,7 @@
           "lon": 3.207
         }
       ],
-      "distance_nm": 115.7
+      "distance_nm": 86.1
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -5751,10 +5847,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 1234.2,
-    "remaining_nm": 12003.9,
-    "total_nm": 13238.1,
-    "progress_pct": 9.3,
+    "travelled_nm": 1265.9,
+    "remaining_nm": 11974.3,
+    "total_nm": 13240.2,
+    "progress_pct": 9.6,
     "days_to_fremantle": 41,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Zeebrugge and H\u00f6egh's published voyage 129 schedule from Zeebrugge to Fremantle, then a short hop to Burswood."
@@ -5765,7 +5861,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "2 Dec 2026, 10:21am AWST",
+    "retrieved_perth": "2 Dec 2026, 12:27pm AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201316 Jan 2027."
   },
   "markers": {
