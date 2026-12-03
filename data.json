@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T12:20:14Z",
-  "as_of_perth": "2 Dec 2026, 8:20pm AWST",
+  "as_of_utc": "2026-12-03T00:25:29Z",
+  "as_of_perth": "3 Dec 2026, 8:25am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,14 +42,14 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-02T12:20:14Z",
-    "perth": "2 Dec 2026, 8:20pm AWST",
-    "lat": 51.441752,
-    "lon": 2.615438,
-    "cog": 216.2,
-    "sog_kn": 2.4,
+    "ts_utc": "2026-12-03T00:25:29Z",
+    "perth": "3 Dec 2026, 8:25am AWST",
+    "lat": 51.442863,
+    "lon": 2.614828,
+    "cog": 79.5,
+    "sog_kn": 0.6,
     "source": "vesselfinder_ml",
-    "status": "Under way",
+    "status": "At anchor",
     "area": "Approaches to Zeebrugge",
     "destination_ais": "SEGOT>BEZEE",
     "destination_name": "Zeebrugge",
@@ -5972,9 +5972,69 @@
         {
           "lat": 51.441752,
           "lon": 2.615438
+        },
+        {
+          "lat": 51.441267,
+          "lon": 2.614623
+        },
+        {
+          "lat": 51.442307,
+          "lon": 2.614847
+        },
+        {
+          "lat": 51.442895,
+          "lon": 2.615043
+        },
+        {
+          "lat": 51.442828,
+          "lon": 2.615577
+        },
+        {
+          "lat": 51.442878,
+          "lon": 2.61438
+        },
+        {
+          "lat": 51.44301,
+          "lon": 2.614957
+        },
+        {
+          "lat": 51.442895,
+          "lon": 2.615485
+        },
+        {
+          "lat": 51.443075,
+          "lon": 2.615022
+        },
+        {
+          "lat": 51.442923,
+          "lon": 2.614472
+        },
+        {
+          "lat": 51.442927,
+          "lon": 2.615235
+        },
+        {
+          "lat": 51.443072,
+          "lon": 2.614517
+        },
+        {
+          "lat": 51.442798,
+          "lon": 2.614063
+        },
+        {
+          "lat": 51.443028,
+          "lon": 2.614803
+        },
+        {
+          "lat": 51.442845,
+          "lon": 2.614102
+        },
+        {
+          "lat": 51.442863,
+          "lon": 2.614828
         }
       ],
-      "distance_nm": 1360.8
+      "distance_nm": 1361.2
     },
     "to_next_port": {
       "label": "Predicted path to Zeebrugge",
@@ -5982,15 +6042,15 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.441752,
-          "lon": 2.615438
+          "lat": 51.442863,
+          "lon": 2.614828
         },
         {
           "lat": 51.331,
           "lon": 3.207
         }
       ],
-      "distance_nm": 23.1
+      "distance_nm": 23.2
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -6223,11 +6283,11 @@
     }
   },
   "distance": {
-    "travelled_nm": 1360.8,
-    "remaining_nm": 11911.3,
-    "total_nm": 13272.1,
+    "travelled_nm": 1361.2,
+    "remaining_nm": 11911.4,
+    "total_nm": 13272.6,
     "progress_pct": 10.3,
-    "days_to_fremantle": 41,
+    "days_to_fremantle": 40,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Zeebrugge and H\u00f6egh's published voyage 129 schedule from Zeebrugge to Fremantle, then a short hop to Burswood."
   },
@@ -6237,7 +6297,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "2 Dec 2026, 8:20pm AWST",
+    "retrieved_perth": "3 Dec 2026, 8:25am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201316 Jan 2027."
   },
   "markers": {
