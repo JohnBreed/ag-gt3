@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T10:22:29Z",
-  "as_of_perth": "4 Dec 2026, 6:22pm AWST",
+  "as_of_utc": "2026-12-04T12:19:29Z",
+  "as_of_perth": "4 Dec 2026, 8:19pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,11 +42,11 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-04T10:22:29Z",
-    "perth": "4 Dec 2026, 6:22pm AWST",
-    "lat": 51.440817,
-    "lon": 2.615987,
-    "cog": 225.0,
+    "ts_utc": "2026-12-04T12:19:29Z",
+    "perth": "4 Dec 2026, 8:19pm AWST",
+    "lat": 51.441065,
+    "lon": 2.615452,
+    "cog": 261.5,
     "sog_kn": 0.1,
     "source": "vesselfinder_ml",
     "status": "At anchor",
@@ -153,15 +153,15 @@
       "locode": "GBSOU",
       "role": "scheduled",
       "eta": "2026-12-08",
-      "etd": "2026-12-09",
-      "date_label": "8\u20139 Dec",
+      "etd": "2026-12-08",
+      "date_label": "8 Dec",
       "detail": "H\u00f6egh published schedule, voyage 129. ETA 8 Dec 2026, ETD 9 Dec 2026.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 14,
       "hoegh_api_eta": "2026-12-08",
-      "hoegh_api_etd": "2026-12-09"
+      "hoegh_api_etd": "2026-12-08"
     },
     {
       "id": "santander",
@@ -170,15 +170,15 @@
       "lon": -3.8044,
       "locode": "ESSDR",
       "role": "scheduled",
-      "eta": "2026-12-11",
+      "eta": "2026-12-10",
       "etd": "2026-12-11",
-      "date_label": "11 Dec",
+      "date_label": "10\u201311 Dec",
       "detail": "H\u00f6egh published schedule, voyage 129. Same-day call, 11 Dec 2026.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-11",
+      "hoegh_api_eta": "2026-12-10",
       "hoegh_api_etd": "2026-12-11"
     },
     {
@@ -6178,8 +6178,8 @@
           "lon": 2.615625
         },
         {
-          "lat": 51.440817,
-          "lon": 2.615987
+          "lat": 51.441065,
+          "lon": 2.615452
         }
       ],
       "distance_nm": 1362.2
@@ -6190,8 +6190,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.440817,
-          "lon": 2.615987
+          "lat": 51.441065,
+          "lon": 2.615452
         },
         {
           "lat": 51.331,
@@ -6445,7 +6445,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "4 Dec 2026, 6:23pm AWST",
+    "retrieved_perth": "4 Dec 2026, 8:21pm AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
