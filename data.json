@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T08:16:29Z",
-  "as_of_perth": "4 Dec 2026, 4:16pm AWST",
+  "as_of_utc": "2026-12-04T10:22:29Z",
+  "as_of_perth": "4 Dec 2026, 6:22pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -24,8 +24,8 @@
     "load_port_code": "DEBRV",
     "discharge_port": "Fremantle",
     "discharge_port_code": "AUFRE",
-    "fremantle_eta": "2027-01-12",
-    "fremantle_eta_label": "12 Jan 2027",
+    "fremantle_eta": "2027-01-14",
+    "fremantle_eta_label": "14 Jan 2027",
     "porsche_milestone": "6 of 8, left the port of shipment",
     "porsche_milestone_date": "2026-11-25"
   },
@@ -42,12 +42,12 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-04T08:16:29Z",
-    "perth": "4 Dec 2026, 4:16pm AWST",
-    "lat": 51.440882,
-    "lon": 2.615625,
-    "cog": 140.8,
-    "sog_kn": 0.0,
+    "ts_utc": "2026-12-04T10:22:29Z",
+    "perth": "4 Dec 2026, 6:22pm AWST",
+    "lat": 51.440817,
+    "lon": 2.615987,
+    "cog": 225.0,
+    "sog_kn": 0.1,
     "source": "vesselfinder_ml",
     "status": "At anchor",
     "area": "Approaches to Zeebrugge",
@@ -152,16 +152,16 @@
       "lon": -1.3968,
       "locode": "GBSOU",
       "role": "scheduled",
-      "eta": "2026-12-06",
-      "etd": "2026-12-07",
-      "date_label": "6\u20137 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. ETA 6 Dec 2026, ETD 7 Dec 2026.",
+      "eta": "2026-12-08",
+      "etd": "2026-12-09",
+      "date_label": "8\u20139 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. ETA 8 Dec 2026, ETD 9 Dec 2026.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 14,
-      "hoegh_api_eta": "2026-12-06",
-      "hoegh_api_etd": "2026-12-07"
+      "hoegh_api_eta": "2026-12-08",
+      "hoegh_api_etd": "2026-12-09"
     },
     {
       "id": "santander",
@@ -170,16 +170,16 @@
       "lon": -3.8044,
       "locode": "ESSDR",
       "role": "scheduled",
-      "eta": "2026-12-09",
-      "etd": "2026-12-09",
-      "date_label": "9 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Same-day call, 9 Dec 2026.",
+      "eta": "2026-12-11",
+      "etd": "2026-12-11",
+      "date_label": "11 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. Same-day call, 11 Dec 2026.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-09",
-      "hoegh_api_etd": "2026-12-09"
+      "hoegh_api_eta": "2026-12-11",
+      "hoegh_api_etd": "2026-12-11"
     },
     {
       "id": "port_elizabeth",
@@ -188,16 +188,16 @@
       "lon": 25.619,
       "locode": "ZAPLZ",
       "role": "scheduled",
-      "eta": "2026-12-25",
-      "etd": "2026-12-26",
-      "date_label": "25\u201326 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Window 25\u201326 Dec.",
+      "eta": "2026-12-27",
+      "etd": "2026-12-28",
+      "date_label": "27\u201328 Dec",
+      "detail": "H\u00f6egh published schedule, voyage 129. Window 27\u201328 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-25",
-      "hoegh_api_etd": "2026-12-26"
+      "hoegh_api_eta": "2026-12-27",
+      "hoegh_api_etd": "2026-12-28"
     },
     {
       "id": "durban",
@@ -206,16 +206,16 @@
       "lon": 31.025,
       "locode": "ZADUR",
       "role": "scheduled",
-      "eta": "2026-12-27",
-      "etd": "2026-12-30",
-      "date_label": "27\u201330 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Window 27\u201330 Dec.",
+      "eta": "2026-12-29",
+      "etd": "2027-01-01",
+      "date_label": "29 Dec\u20131 Jan",
+      "detail": "H\u00f6egh published schedule, voyage 129. Window 29 Dec\u20131 Jan.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 9,
       "label_dy": 4,
-      "hoegh_api_eta": "2026-12-27",
-      "hoegh_api_etd": "2026-12-30"
+      "hoegh_api_eta": "2026-12-29",
+      "hoegh_api_etd": "2027-01-01"
     },
     {
       "id": "fremantle",
@@ -224,16 +224,16 @@
       "lon": 115.75,
       "locode": "AUFRE",
       "role": "discharge",
-      "eta": "2027-01-12",
-      "etd": "2027-01-14",
-      "date_label": "12 Jan (cargo ETA)",
-      "detail": "H\u00f6egh discharge port. Cargo-record ETA 12 Jan 2027. H\u00f6egh sailing-schedule window 11\u201314 Jan. The car leaves the ship here.",
+      "eta": "2027-01-14",
+      "etd": "2027-01-16",
+      "date_label": "14 Jan (cargo ETA)",
+      "detail": "H\u00f6egh discharge port. Cargo-record ETA 14 Jan 2027. H\u00f6egh sailing-schedule window 13\u201316 Jan. The car leaves the ship here.",
       "source": "H\u00f6egh cargo record (ETA) and sailing schedule (window)",
       "label_anchor": "end",
       "label_dx": -12,
       "label_dy": -20,
-      "hoegh_api_eta": "2027-01-11",
-      "hoegh_api_etd": "2027-01-14"
+      "hoegh_api_eta": "2027-01-13",
+      "hoegh_api_etd": "2027-01-16"
     }
   ],
   "routes": {
@@ -6176,6 +6176,10 @@
         {
           "lat": 51.440882,
           "lon": 2.615625
+        },
+        {
+          "lat": 51.440817,
+          "lon": 2.615987
         }
       ],
       "distance_nm": 1362.2
@@ -6186,8 +6190,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.440882,
-          "lon": 2.615625
+          "lat": 51.440817,
+          "lon": 2.615987
         },
         {
           "lat": 51.331,
@@ -6431,7 +6435,7 @@
     "remaining_nm": 11911.3,
     "total_nm": 13273.5,
     "progress_pct": 10.3,
-    "days_to_fremantle": 39,
+    "days_to_fremantle": 41,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Zeebrugge and H\u00f6egh's published voyage 129 schedule from Zeebrugge to Fremantle, then a short hop to Burswood."
   },
@@ -6441,8 +6445,8 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "4 Dec 2026, 4:19pm AWST",
-    "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201316 Jan 2027."
+    "retrieved_perth": "4 Dec 2026, 6:23pm AWST",
+    "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
     "john": {
