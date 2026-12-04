@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T12:19:29Z",
-  "as_of_perth": "3 Dec 2026, 8:19pm AWST",
+  "as_of_utc": "2026-12-04T00:19:29Z",
+  "as_of_perth": "4 Dec 2026, 8:19am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,12 +42,12 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-03T12:19:29Z",
-    "perth": "3 Dec 2026, 8:19pm AWST",
-    "lat": 51.44077,
-    "lon": 2.614285,
-    "cog": 175.1,
-    "sog_kn": 0.4,
+    "ts_utc": "2026-12-04T00:19:29Z",
+    "perth": "4 Dec 2026, 8:19am AWST",
+    "lat": 51.440708,
+    "lon": 2.61425,
+    "cog": 194.1,
+    "sog_kn": 0.0,
     "source": "vesselfinder_ml",
     "status": "At anchor",
     "area": "Approaches to Zeebrugge",
@@ -6098,11 +6098,55 @@
           "lon": 2.614622
         },
         {
-          "lat": 51.44077,
-          "lon": 2.614285
+          "lat": 51.440798,
+          "lon": 2.614223
+        },
+        {
+          "lat": 51.440927,
+          "lon": 2.613728
+        },
+        {
+          "lat": 51.44057,
+          "lon": 2.613867
+        },
+        {
+          "lat": 51.4402,
+          "lon": 2.614023
+        },
+        {
+          "lat": 51.43989,
+          "lon": 2.61429
+        },
+        {
+          "lat": 51.440222,
+          "lon": 2.614583
+        },
+        {
+          "lat": 51.440593,
+          "lon": 2.614287
+        },
+        {
+          "lat": 51.440942,
+          "lon": 2.61438
+        },
+        {
+          "lat": 51.441063,
+          "lon": 2.614908
+        },
+        {
+          "lat": 51.440782,
+          "lon": 2.615395
+        },
+        {
+          "lat": 51.440835,
+          "lon": 2.614627
+        },
+        {
+          "lat": 51.440708,
+          "lon": 2.61425
         }
       ],
-      "distance_nm": 1361.7
+      "distance_nm": 1361.9
     },
     "to_next_port": {
       "label": "Predicted path to Zeebrugge",
@@ -6110,8 +6154,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.44077,
-          "lon": 2.614285
+          "lat": 51.440708,
+          "lon": 2.61425
         },
         {
           "lat": 51.331,
@@ -6351,11 +6395,11 @@
     }
   },
   "distance": {
-    "travelled_nm": 1361.7,
+    "travelled_nm": 1361.9,
     "remaining_nm": 11911.4,
-    "total_nm": 13273.1,
+    "total_nm": 13273.3,
     "progress_pct": 10.3,
-    "days_to_fremantle": 40,
+    "days_to_fremantle": 39,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Zeebrugge and H\u00f6egh's published voyage 129 schedule from Zeebrugge to Fremantle, then a short hop to Burswood."
   },
@@ -6365,7 +6409,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "3 Dec 2026, 8:22pm AWST",
+    "retrieved_perth": "4 Dec 2026, 8:20am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201316 Jan 2027."
   },
   "markers": {
