@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-05T02:16:29Z",
-  "as_of_perth": "5 Dec 2026, 10:16am AWST",
+  "as_of_utc": "2026-12-05T04:19:29Z",
+  "as_of_perth": "5 Dec 2026, 12:19pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,12 +42,12 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-05T02:16:29Z",
-    "perth": "5 Dec 2026, 10:16am AWST",
-    "lat": 51.441698,
-    "lon": 2.615525,
-    "cog": 341.2,
-    "sog_kn": 0.1,
+    "ts_utc": "2026-12-05T04:19:29Z",
+    "perth": "5 Dec 2026, 12:19pm AWST",
+    "lat": 51.44086,
+    "lon": 2.615648,
+    "cog": 193.7,
+    "sog_kn": 0.0,
     "source": "vesselfinder_ml",
     "status": "At anchor",
     "area": "Approaches to Zeebrugge",
@@ -6274,11 +6274,19 @@
           "lon": 2.615673
         },
         {
-          "lat": 51.441698,
-          "lon": 2.615525
+          "lat": 51.441423,
+          "lon": 2.61551
+        },
+        {
+          "lat": 51.44109,
+          "lon": 2.615455
+        },
+        {
+          "lat": 51.44086,
+          "lon": 2.615648
         }
       ],
-      "distance_nm": 1362.9
+      "distance_nm": 1363.0
     },
     "to_next_port": {
       "label": "Predicted path to Zeebrugge",
@@ -6286,8 +6294,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.441698,
-          "lon": 2.615525
+          "lat": 51.44086,
+          "lon": 2.615648
         },
         {
           "lat": 51.331,
@@ -6527,9 +6535,9 @@
     }
   },
   "distance": {
-    "travelled_nm": 1362.9,
+    "travelled_nm": 1363.0,
     "remaining_nm": 11911.3,
-    "total_nm": 13274.2,
+    "total_nm": 13274.3,
     "progress_pct": 10.3,
     "days_to_fremantle": 40,
     "remaining_is_estimate": true,
@@ -6541,7 +6549,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "5 Dec 2026, 10:19am AWST",
+    "retrieved_perth": "5 Dec 2026, 12:19pm AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
