@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-05T00:22:29Z",
-  "as_of_perth": "5 Dec 2026, 8:22am AWST",
+  "as_of_utc": "2026-12-05T02:16:29Z",
+  "as_of_perth": "5 Dec 2026, 10:16am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,12 +42,12 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-05T00:22:29Z",
-    "perth": "5 Dec 2026, 8:22am AWST",
-    "lat": 51.44203,
-    "lon": 2.616558,
-    "cog": 268.2,
-    "sog_kn": 0.0,
+    "ts_utc": "2026-12-05T02:16:29Z",
+    "perth": "5 Dec 2026, 10:16am AWST",
+    "lat": 51.441698,
+    "lon": 2.615525,
+    "cog": 341.2,
+    "sog_kn": 0.1,
     "source": "vesselfinder_ml",
     "status": "At anchor",
     "area": "Approaches to Zeebrugge",
@@ -6266,8 +6266,16 @@
           "lon": 2.616607
         },
         {
-          "lat": 51.44203,
-          "lon": 2.616558
+          "lat": 51.442128,
+          "lon": 2.616127
+        },
+        {
+          "lat": 51.44193,
+          "lon": 2.615673
+        },
+        {
+          "lat": 51.441698,
+          "lon": 2.615525
         }
       ],
       "distance_nm": 1362.9
@@ -6278,8 +6286,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.44203,
-          "lon": 2.616558
+          "lat": 51.441698,
+          "lon": 2.615525
         },
         {
           "lat": 51.331,
@@ -6533,7 +6541,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "5 Dec 2026, 8:23am AWST",
+    "retrieved_perth": "5 Dec 2026, 10:19am AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
