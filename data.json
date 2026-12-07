@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T04:15:22Z",
-  "as_of_perth": "7 Dec 2026, 12:15pm AWST",
+  "as_of_utc": "2026-12-07T06:21:22Z",
+  "as_of_perth": "7 Dec 2026, 2:21pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,9 +42,9 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-07T04:15:22Z",
-    "perth": "7 Dec 2026, 12:15pm AWST",
-    "lat": 51.30628,
+    "ts_utc": "2026-12-07T06:21:22Z",
+    "perth": "7 Dec 2026, 2:21pm AWST",
+    "lat": 51.306287,
     "lon": 3.227677,
     "cog": 54.4,
     "sog_kn": 0.0,
@@ -6505,7 +6505,7 @@
           "lon": 3.227745
         },
         {
-          "lat": 51.30628,
+          "lat": 51.306287,
           "lon": 3.227677
         }
       ],
@@ -6517,7 +6517,7 @@
       "source": "Ship is moored at Zeebrugge; predicted approach path no longer used",
       "points": [
         {
-          "lat": 51.30628,
+          "lat": 51.306287,
           "lon": 3.227677
         }
       ],
@@ -6768,7 +6768,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "7 Dec 2026, 12:18pm AWST",
+    "retrieved_perth": "7 Dec 2026, 2:23pm AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
