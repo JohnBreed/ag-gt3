@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T10:18:22Z",
-  "as_of_perth": "7 Dec 2026, 6:18pm AWST",
+  "as_of_utc": "2026-12-07T12:24:22Z",
+  "as_of_perth": "7 Dec 2026, 8:24pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,10 +42,10 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-07T10:18:22Z",
-    "perth": "7 Dec 2026, 6:18pm AWST",
-    "lat": 51.306263,
-    "lon": 3.227688,
+    "ts_utc": "2026-12-07T12:24:22Z",
+    "perth": "7 Dec 2026, 8:24pm AWST",
+    "lat": 51.30628,
+    "lon": 3.227692,
     "cog": 54.4,
     "sog_kn": 0.0,
     "source": "vesselfinder_ml",
@@ -60,13 +60,13 @@
     "locode": "BEZEE",
     "lat": 51.331,
     "lon": 3.207,
-    "eta_utc": "2026-12-05T09:45:14Z",
-    "eta_perth": "Arrived 5 Dec 2026, 5:45pm AWST",
+    "eta_utc": "2026-12-05T09:48:04Z",
+    "eta_perth": "Arrived 5 Dec 2026, 5:48pm AWST",
     "confirmed": true,
     "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)",
     "arrived": true,
-    "ata_utc": "2026-12-05T09:45:14Z",
-    "ata_perth": "5 Dec 2026, 5:45pm AWST"
+    "ata_utc": "2026-12-05T09:48:04Z",
+    "ata_perth": "5 Dec 2026, 5:48pm AWST"
   },
   "previous_ais_destination": {
     "name": "Zeebrugge",
@@ -140,7 +140,7 @@
       "eta": "2026-12-02",
       "etd": "2026-12-05",
       "date_label": "Arrived 5 Dec",
-      "detail": "Arrived 5 Dec 2026, 5:45pm AWST. Moored at Zeebrugge. H\u00f6egh published call, 2\u20135 Dec.",
+      "detail": "Arrived 5 Dec 2026, 5:48pm AWST. Moored at Zeebrugge. H\u00f6egh published call, 2\u20135 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 10,
@@ -6505,8 +6505,8 @@
           "lon": 3.227745
         },
         {
-          "lat": 51.306263,
-          "lon": 3.227688
+          "lat": 51.30628,
+          "lon": 3.227692
         }
       ],
       "distance_nm": 1395.9
@@ -6517,8 +6517,8 @@
       "source": "Ship is moored at Zeebrugge; predicted approach path no longer used",
       "points": [
         {
-          "lat": 51.306263,
-          "lon": 3.227688
+          "lat": 51.30628,
+          "lon": 3.227692
         }
       ],
       "distance_nm": 0.0
@@ -6768,7 +6768,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "7 Dec 2026, 6:20pm AWST",
+    "retrieved_perth": "7 Dec 2026, 8:25pm AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
