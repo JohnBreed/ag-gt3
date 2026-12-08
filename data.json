@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T00:21:01Z",
-  "as_of_perth": "8 Dec 2026, 8:21am AWST",
+  "as_of_utc": "2026-12-08T02:23:44Z",
+  "as_of_perth": "8 Dec 2026, 10:23am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,12 +42,12 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-08T00:21:01Z",
-    "perth": "8 Dec 2026, 8:21am AWST",
-    "lat": 51.351262,
-    "lon": 2.345418,
-    "cog": 250.0,
-    "sog_kn": 15.9,
+    "ts_utc": "2026-12-08T02:23:44Z",
+    "perth": "8 Dec 2026, 10:23am AWST",
+    "lat": 51.182005,
+    "lon": 1.690282,
+    "cog": 227.2,
+    "sog_kn": 16.8,
     "source": "vesselfinder_ml",
     "status": "Under way",
     "area": "North Sea, off the Belgian and Dutch coast, westbound for Southampton",
@@ -6656,9 +6656,109 @@
         {
           "lat": 51.351262,
           "lon": 2.345418
+        },
+        {
+          "lat": 51.344895,
+          "lon": 2.316927
+        },
+        {
+          "lat": 51.338238,
+          "lon": 2.284217
+        },
+        {
+          "lat": 51.343832,
+          "lon": 2.25086
+        },
+        {
+          "lat": 51.355383,
+          "lon": 2.217645
+        },
+        {
+          "lat": 51.366272,
+          "lon": 2.184297
+        },
+        {
+          "lat": 51.377857,
+          "lon": 2.149313
+        },
+        {
+          "lat": 51.389442,
+          "lon": 2.116973
+        },
+        {
+          "lat": 51.402428,
+          "lon": 2.0828
+        },
+        {
+          "lat": 51.414288,
+          "lon": 2.05152
+        },
+        {
+          "lat": 51.424257,
+          "lon": 2.018447
+        },
+        {
+          "lat": 51.421352,
+          "lon": 1.983118
+        },
+        {
+          "lat": 51.409125,
+          "lon": 1.953128
+        },
+        {
+          "lat": 51.397553,
+          "lon": 1.926423
+        },
+        {
+          "lat": 51.382763,
+          "lon": 1.897408
+        },
+        {
+          "lat": 51.366617,
+          "lon": 1.878558
+        },
+        {
+          "lat": 51.345982,
+          "lon": 1.861337
+        },
+        {
+          "lat": 51.326852,
+          "lon": 1.844818
+        },
+        {
+          "lat": 51.308062,
+          "lon": 1.82837
+        },
+        {
+          "lat": 51.288333,
+          "lon": 1.810387
+        },
+        {
+          "lat": 51.268798,
+          "lon": 1.792325
+        },
+        {
+          "lat": 51.24953,
+          "lon": 1.774342
+        },
+        {
+          "lat": 51.229297,
+          "lon": 1.755367
+        },
+        {
+          "lat": 51.21047,
+          "lon": 1.735195
+        },
+        {
+          "lat": 51.193632,
+          "lon": 1.710012
+        },
+        {
+          "lat": 51.182005,
+          "lon": 1.690282
         }
       ],
-      "distance_nm": 1432.8
+      "distance_nm": 1466.2
     },
     "to_next_port": {
       "label": "Predicted path to Southampton",
@@ -6666,16 +6766,24 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.351262,
-          "lon": 2.345418
+          "lat": 51.182005,
+          "lon": 1.690282
         },
         {
-          "lat": 51.354462,
-          "lon": 2.174266
+          "lat": 51.18019,
+          "lon": 1.68714
+        },
+        {
+          "lat": 51.041321,
+          "lon": 1.568233
         },
         {
           "lat": 50.99019,
           "lon": 1.480863
+        },
+        {
+          "lat": 50.913341,
+          "lon": 1.349725
         },
         {
           "lat": 50.658801,
@@ -6706,7 +6814,7 @@
           "lon": -1.3968
         }
       ],
-      "distance_nm": 160.7
+      "distance_nm": 134.6
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -6904,10 +7012,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 1432.8,
-    "remaining_nm": 11827.4,
-    "total_nm": 13260.2,
-    "progress_pct": 10.8,
+    "travelled_nm": 1466.2,
+    "remaining_nm": 11801.3,
+    "total_nm": 13267.5,
+    "progress_pct": 11.1,
     "days_to_fremantle": 37,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Southampton and H\u00f6egh's published voyage 129 schedule from Southampton to Fremantle, then a short hop to Burswood."
@@ -6918,7 +7026,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "8 Dec 2026, 8:21am AWST",
+    "retrieved_perth": "8 Dec 2026, 10:24am AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
