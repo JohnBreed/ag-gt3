@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T12:24:22Z",
-  "as_of_perth": "7 Dec 2026, 8:24pm AWST",
+  "as_of_utc": "2026-12-08T00:21:01Z",
+  "as_of_perth": "8 Dec 2026, 8:21am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,31 +42,28 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-07T12:24:22Z",
-    "perth": "7 Dec 2026, 8:24pm AWST",
-    "lat": 51.30628,
-    "lon": 3.227692,
-    "cog": 54.4,
-    "sog_kn": 0.0,
+    "ts_utc": "2026-12-08T00:21:01Z",
+    "perth": "8 Dec 2026, 8:21am AWST",
+    "lat": 51.351262,
+    "lon": 2.345418,
+    "cog": 250.0,
+    "sog_kn": 15.9,
     "source": "vesselfinder_ml",
-    "status": "Moored",
-    "area": "Zeebrugge",
-    "destination_ais": "SEGOT>BEZEE",
-    "destination_name": "Zeebrugge",
-    "destination_locode": "BEZEE"
+    "status": "Under way",
+    "area": "North Sea, off the Belgian and Dutch coast, westbound for Southampton",
+    "destination_ais": "BEZEE>GBSOU",
+    "destination_name": "Southampton",
+    "destination_locode": "GBSOU"
   },
   "next_port": {
-    "name": "Zeebrugge",
-    "locode": "BEZEE",
-    "lat": 51.331,
-    "lon": 3.207,
-    "eta_utc": "2026-12-05T09:48:04Z",
-    "eta_perth": "Arrived 5 Dec 2026, 5:48pm AWST",
+    "name": "Southampton",
+    "locode": "GBSOU",
+    "lat": 50.8965,
+    "lon": -1.3968,
+    "eta_utc": "2026-12-08T10:00:00Z",
+    "eta_perth": "8 Dec 2026, 6:00pm AWST",
     "confirmed": true,
-    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)",
-    "arrived": true,
-    "ata_utc": "2026-12-05T09:48:04Z",
-    "ata_perth": "5 Dec 2026, 5:48pm AWST"
+    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)"
   },
   "previous_ais_destination": {
     "name": "Zeebrugge",
@@ -136,11 +133,11 @@
       "lat": 51.331,
       "lon": 3.207,
       "locode": "BEZEE",
-      "role": "current",
+      "role": "prior_ship_call",
       "eta": "2026-12-02",
       "etd": "2026-12-05",
-      "date_label": "Arrived 5 Dec",
-      "detail": "Arrived 5 Dec 2026, 5:48pm AWST. Moored at Zeebrugge. H\u00f6egh published call, 2\u20135 Dec.",
+      "date_label": "Sailed 8 Dec",
+      "detail": "Arrived 5 Dec 2026, 5:48pm AWST. Sailed 8 Dec 2026, 6:04am AWST. H\u00f6egh published call, 2\u20135 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 10,
@@ -154,11 +151,11 @@
       "lat": 50.8965,
       "lon": -1.3968,
       "locode": "GBSOU",
-      "role": "scheduled",
+      "role": "next",
       "eta": "2026-12-08",
       "etd": "2026-12-08",
       "date_label": "8 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. ETA 8 Dec 2026, ETD 9 Dec 2026.",
+      "detail": "H\u00f6egh published schedule, voyage 129, 8 Dec. AIS destination, ETA 8 Dec 2026, 6:00pm AWST.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
@@ -6505,65 +6502,218 @@
           "lon": 3.227745
         },
         {
-          "lat": 51.30628,
-          "lon": 3.227692
+          "lat": 51.30901,
+          "lon": 3.226993
+        },
+        {
+          "lat": 51.313923,
+          "lon": 3.223798
+        },
+        {
+          "lat": 51.316653,
+          "lon": 3.222002
+        },
+        {
+          "lat": 51.324012,
+          "lon": 3.2227
+        },
+        {
+          "lat": 51.330667,
+          "lon": 3.220025
+        },
+        {
+          "lat": 51.334433,
+          "lon": 3.216765
+        },
+        {
+          "lat": 51.335372,
+          "lon": 3.21609
+        },
+        {
+          "lat": 51.337887,
+          "lon": 3.213728
+        },
+        {
+          "lat": 51.342328,
+          "lon": 3.21044
+        },
+        {
+          "lat": 51.353525,
+          "lon": 3.202085
+        },
+        {
+          "lat": 51.367142,
+          "lon": 3.185663
+        },
+        {
+          "lat": 51.382813,
+          "lon": 3.165258
+        },
+        {
+          "lat": 51.393777,
+          "lon": 3.139002
+        },
+        {
+          "lat": 51.398683,
+          "lon": 3.109495
+        },
+        {
+          "lat": 51.403522,
+          "lon": 3.077302
+        },
+        {
+          "lat": 51.406835,
+          "lon": 3.044267
+        },
+        {
+          "lat": 51.401383,
+          "lon": 3.015852
+        },
+        {
+          "lat": 51.392235,
+          "lon": 2.985953
+        },
+        {
+          "lat": 51.38526,
+          "lon": 2.955808
+        },
+        {
+          "lat": 51.382082,
+          "lon": 2.923187
+        },
+        {
+          "lat": 51.379132,
+          "lon": 2.887525
+        },
+        {
+          "lat": 51.37648,
+          "lon": 2.856423
+        },
+        {
+          "lat": 51.374137,
+          "lon": 2.828642
+        },
+        {
+          "lat": 51.371842,
+          "lon": 2.79912
+        },
+        {
+          "lat": 51.369995,
+          "lon": 2.771718
+        },
+        {
+          "lat": 51.373088,
+          "lon": 2.752215
+        },
+        {
+          "lat": 51.372605,
+          "lon": 2.727275
+        },
+        {
+          "lat": 51.373245,
+          "lon": 2.696163
+        },
+        {
+          "lat": 51.37485,
+          "lon": 2.662735
+        },
+        {
+          "lat": 51.37695,
+          "lon": 2.6267
+        },
+        {
+          "lat": 51.378267,
+          "lon": 2.589743
+        },
+        {
+          "lat": 51.379073,
+          "lon": 2.55357
+        },
+        {
+          "lat": 51.379177,
+          "lon": 2.520198
+        },
+        {
+          "lat": 51.379008,
+          "lon": 2.48405
+        },
+        {
+          "lat": 51.373897,
+          "lon": 2.451235
+        },
+        {
+          "lat": 51.36689,
+          "lon": 2.418302
+        },
+        {
+          "lat": 51.359855,
+          "lon": 2.385237
+        },
+        {
+          "lat": 51.352295,
+          "lon": 2.350027
+        },
+        {
+          "lat": 51.351262,
+          "lon": 2.345418
         }
       ],
-      "distance_nm": 1395.9
+      "distance_nm": 1432.8
     },
     "to_next_port": {
-      "label": "Alongside at Zeebrugge",
+      "label": "Predicted path to Southampton",
       "style": "dashed",
-      "source": "Ship is moored at Zeebrugge; predicted approach path no longer used",
+      "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 51.30628,
-          "lon": 3.227692
+          "lat": 51.351262,
+          "lon": 2.345418
+        },
+        {
+          "lat": 51.354462,
+          "lon": 2.174266
+        },
+        {
+          "lat": 50.99019,
+          "lon": 1.480863
+        },
+        {
+          "lat": 50.658801,
+          "lon": 0.539311
+        },
+        {
+          "lat": 50.618366,
+          "lon": 0.276934
+        },
+        {
+          "lat": 50.623034,
+          "lon": -0.700238
+        },
+        {
+          "lat": 50.708518,
+          "lon": -0.963841
+        },
+        {
+          "lat": 50.8136,
+          "lon": -1.30003
+        },
+        {
+          "lat": 50.87757,
+          "lon": -1.39035
+        },
+        {
+          "lat": 50.8965,
+          "lon": -1.3968
         }
       ],
-      "distance_nm": 0.0
+      "distance_nm": 160.7
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
       "style": "dashed",
-      "source": "H\u00f6egh sailing schedule for voyage 129 from Zeebrugge to Fremantle, then a short hop to Sausageworx Garage, Burswood. Sea-lane via the English Channel, Bay of Biscay, West Africa and the Cape of Good Hope.",
-      "distance_nm": 11888.2,
+      "source": "H\u00f6egh sailing schedule for voyage 129 from Southampton to Fremantle, then a short hop to Sausageworx Garage, Burswood. Sea-lane via the English Channel, Bay of Biscay, West Africa and the Cape of Good Hope.",
+      "distance_nm": 11666.7,
       "points": [
-        {
-          "lat": 51.331,
-          "lon": 3.207,
-          "note": "Zeebrugge"
-        },
-        {
-          "lat": 51.4,
-          "lon": 2.4
-        },
-        {
-          "lat": 51.15,
-          "lon": 1.6,
-          "note": "English Channel"
-        },
-        {
-          "lat": 50.85,
-          "lon": 1.1
-        },
-        {
-          "lat": 50.55,
-          "lon": 0.2
-        },
-        {
-          "lat": 50.45,
-          "lon": -1.2,
-          "note": "South of the Isle of Wight"
-        },
-        {
-          "lat": 50.55,
-          "lon": -1.6
-        },
-        {
-          "lat": 50.7,
-          "lon": -1.55
-        },
         {
           "lat": 50.8965,
           "lon": -1.3968,
@@ -6754,13 +6904,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 1395.9,
-    "remaining_nm": 11888.2,
-    "total_nm": 13284.1,
-    "progress_pct": 10.5,
-    "days_to_fremantle": 38,
+    "travelled_nm": 1432.8,
+    "remaining_nm": 11827.4,
+    "total_nm": 13260.2,
+    "progress_pct": 10.8,
+    "days_to_fremantle": 37,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Zeebrugge and H\u00f6egh's published voyage 129 schedule from Zeebrugge to Fremantle, then a short hop to Burswood."
+    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Southampton and H\u00f6egh's published voyage 129 schedule from Southampton to Fremantle, then a short hop to Burswood."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
@@ -6768,7 +6918,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "7 Dec 2026, 8:25pm AWST",
+    "retrieved_perth": "8 Dec 2026, 8:21am AWST",
     "fremantle_display": "Show the cargo-record ETA of 14 Jan 2027 on the map; H\u00f6egh schedule window is 13\u201316 Jan 2027."
   },
   "markers": {
