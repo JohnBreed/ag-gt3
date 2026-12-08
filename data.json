@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T04:25:19Z",
-  "as_of_perth": "8 Dec 2026, 12:25pm AWST",
+  "as_of_utc": "2026-12-08T06:26:25Z",
+  "as_of_perth": "8 Dec 2026, 2:26pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-08T04:25:19Z",
-    "perth": "8 Dec 2026, 12:25pm AWST",
-    "lat": 50.800257,
-    "lon": 0.937715,
-    "cog": 234.3,
-    "sog_kn": 19.3,
+    "ts_utc": "2026-12-08T06:26:25Z",
+    "perth": "8 Dec 2026, 2:26pm AWST",
+    "lat": 50.55673,
+    "lon": 0.100235,
+    "cog": 258.7,
+    "sog_kn": 16.8,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "English Channel, off Dungeness, westbound for Southampton",
+    "area": "English Channel, south of Beachy Head, westbound for Southampton",
     "destination_ais": "BEZEE>GBSOU",
     "destination_name": "Southampton",
     "destination_locode": "GBSOU"
@@ -6858,11 +6858,107 @@
           "lon": 0.939847
         },
         {
-          "lat": 50.800257,
-          "lon": 0.937715
+          "lat": 50.786322,
+          "lon": 0.908842
+        },
+        {
+          "lat": 50.76949,
+          "lon": 0.877182
+        },
+        {
+          "lat": 50.753622,
+          "lon": 0.846492
+        },
+        {
+          "lat": 50.737092,
+          "lon": 0.814873
+        },
+        {
+          "lat": 50.718603,
+          "lon": 0.781477
+        },
+        {
+          "lat": 50.703722,
+          "lon": 0.75121
+        },
+        {
+          "lat": 50.690327,
+          "lon": 0.716778
+        },
+        {
+          "lat": 50.676292,
+          "lon": 0.680343
+        },
+        {
+          "lat": 50.66351,
+          "lon": 0.647278
+        },
+        {
+          "lat": 50.650857,
+          "lon": 0.614483
+        },
+        {
+          "lat": 50.637352,
+          "lon": 0.578933
+        },
+        {
+          "lat": 50.625447,
+          "lon": 0.542312
+        },
+        {
+          "lat": 50.619262,
+          "lon": 0.50689
+        },
+        {
+          "lat": 50.612907,
+          "lon": 0.469385
+        },
+        {
+          "lat": 50.606517,
+          "lon": 0.432203
+        },
+        {
+          "lat": 50.600317,
+          "lon": 0.395852
+        },
+        {
+          "lat": 50.593922,
+          "lon": 0.358667
+        },
+        {
+          "lat": 50.587763,
+          "lon": 0.322757
+        },
+        {
+          "lat": 50.581825,
+          "lon": 0.288008
+        },
+        {
+          "lat": 50.576457,
+          "lon": 0.251487
+        },
+        {
+          "lat": 50.571532,
+          "lon": 0.213558
+        },
+        {
+          "lat": 50.567293,
+          "lon": 0.18078
+        },
+        {
+          "lat": 50.562462,
+          "lon": 0.14449
+        },
+        {
+          "lat": 50.557835,
+          "lon": 0.108755
+        },
+        {
+          "lat": 50.55673,
+          "lon": 0.100235
         }
       ],
-      "distance_nm": 1502.8
+      "distance_nm": 1538.5
     },
     "to_next_port": {
       "label": "Predicted path to Southampton",
@@ -6870,16 +6966,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 50.800257,
-          "lon": 0.937715
-        },
-        {
-          "lat": 50.658801,
-          "lon": 0.539311
-        },
-        {
-          "lat": 50.618366,
-          "lon": 0.276934
+          "lat": 50.55673,
+          "lon": 0.100235
         },
         {
           "lat": 50.623034,
@@ -6902,7 +6990,7 @@
           "lon": -1.3968
         }
       ],
-      "distance_nm": 96.7
+      "distance_nm": 62.6
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -7100,10 +7188,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 1502.8,
-    "remaining_nm": 11763.4,
-    "total_nm": 13266.2,
-    "progress_pct": 11.3,
+    "travelled_nm": 1538.5,
+    "remaining_nm": 11729.3,
+    "total_nm": 13267.8,
+    "progress_pct": 11.6,
     "days_to_fremantle": 37,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Southampton and H\u00f6egh's published voyage 129 schedule from Southampton to Fremantle, then a short hop to Burswood."
