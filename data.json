@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-09T04:22:59Z",
-  "as_of_perth": "9 Dec 2026, 12:22pm AWST",
+  "as_of_utc": "2026-12-09T06:16:04Z",
+  "as_of_perth": "9 Dec 2026, 2:16pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-09T04:22:59Z",
-    "perth": "9 Dec 2026, 12:22pm AWST",
-    "lat": 50.020102,
-    "lon": -2.830355,
-    "cog": 252.8,
-    "sog_kn": 17.0,
+    "ts_utc": "2026-12-09T06:16:04Z",
+    "perth": "9 Dec 2026, 2:16pm AWST",
+    "lat": 49.786345,
+    "lon": -3.525637,
+    "cog": 233.3,
+    "sog_kn": 16.3,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "English Channel, south-west of Portland, west-south-westbound for Santander",
+    "area": "western English Channel, south of Start Point, south-westbound for Santander",
     "destination_ais": "GBSOU>ESSDR",
     "destination_name": "Santander",
     "destination_locode": "ESSDR"
@@ -7608,9 +7608,105 @@
         {
           "lat": 50.020102,
           "lon": -2.830355
+        },
+        {
+          "lat": 50.01624,
+          "lon": -2.849473
+        },
+        {
+          "lat": 50.009128,
+          "lon": -2.884862
+        },
+        {
+          "lat": 50.002608,
+          "lon": -2.916737
+        },
+        {
+          "lat": 49.995532,
+          "lon": -2.951282
+        },
+        {
+          "lat": 49.987257,
+          "lon": -2.983823
+        },
+        {
+          "lat": 49.977435,
+          "lon": -3.016517
+        },
+        {
+          "lat": 49.967818,
+          "lon": -3.048467
+        },
+        {
+          "lat": 49.958105,
+          "lon": -3.081143
+        },
+        {
+          "lat": 49.950375,
+          "lon": -3.111807
+        },
+        {
+          "lat": 49.942353,
+          "lon": -3.145752
+        },
+        {
+          "lat": 49.93464,
+          "lon": -3.178925
+        },
+        {
+          "lat": 49.927918,
+          "lon": -3.211333
+        },
+        {
+          "lat": 49.919393,
+          "lon": -3.241955
+        },
+        {
+          "lat": 49.908422,
+          "lon": -3.271318
+        },
+        {
+          "lat": 49.895987,
+          "lon": -3.301085
+        },
+        {
+          "lat": 49.8834,
+          "lon": -3.327907
+        },
+        {
+          "lat": 49.869292,
+          "lon": -3.356528
+        },
+        {
+          "lat": 49.856222,
+          "lon": -3.382987
+        },
+        {
+          "lat": 49.842428,
+          "lon": -3.411032
+        },
+        {
+          "lat": 49.828945,
+          "lon": -3.438357
+        },
+        {
+          "lat": 49.815442,
+          "lon": -3.465735
+        },
+        {
+          "lat": 49.801558,
+          "lon": -3.494302
+        },
+        {
+          "lat": 49.788155,
+          "lon": -3.521777
+        },
+        {
+          "lat": 49.786345,
+          "lon": -3.525637
         }
       ],
-      "distance_nm": 1715.5
+      "distance_nm": 1746.2
     },
     "to_next_port": {
       "label": "Predicted path to Santander",
@@ -7618,12 +7714,12 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 50.020102,
-          "lon": -2.830355
+          "lat": 49.786345,
+          "lon": -3.525637
         },
         {
-          "lat": 50.01928,
-          "lon": -2.83446
+          "lat": 49.78367,
+          "lon": -3.5311
         },
         {
           "lat": 48.74429,
@@ -7654,7 +7750,7 @@
           "lon": -3.8044
         }
       ],
-      "distance_nm": 466.8
+      "distance_nm": 436.8
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -7805,10 +7901,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 1715.5,
-    "remaining_nm": 11467.1,
-    "total_nm": 13182.6,
-    "progress_pct": 13.0,
+    "travelled_nm": 1746.2,
+    "remaining_nm": 11437.1,
+    "total_nm": 13183.3,
+    "progress_pct": 13.2,
     "days_to_fremantle": 36,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Santander and H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood."
