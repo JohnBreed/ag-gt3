@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T12:22:26Z",
-  "as_of_perth": "8 Dec 2026, 8:22pm AWST",
+  "as_of_utc": "2026-12-09T00:16:10Z",
+  "as_of_perth": "9 Dec 2026, 8:16am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,35 +42,35 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-08T12:22:26Z",
-    "perth": "8 Dec 2026, 8:22pm AWST",
-    "lat": 50.885152,
-    "lon": -1.399735,
-    "cog": 335.0,
-    "sog_kn": 2.2,
+    "ts_utc": "2026-12-09T00:16:10Z",
+    "perth": "9 Dec 2026, 8:16am AWST",
+    "lat": 50.53612,
+    "lon": -1.014972,
+    "cog": 213.2,
+    "sog_kn": 19.1,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "Southampton Water, approaching Southampton",
-    "destination_ais": "BEZEE>GBSOU",
-    "destination_name": "Southampton",
-    "destination_locode": "GBSOU"
+    "area": "English Channel, south-east of the Isle of Wight, south-westbound for Santander",
+    "destination_ais": "GBSOU>ESSDR",
+    "destination_name": "Santander",
+    "destination_locode": "ESSDR"
   },
   "next_port": {
-    "name": "Southampton",
-    "locode": "GBSOU",
-    "lat": 50.8965,
-    "lon": -1.3968,
-    "eta_utc": "2026-12-08T10:00:00Z",
-    "eta_perth": "8 Dec 2026, 6:00pm AWST",
+    "name": "Santander",
+    "locode": "ESSDR",
+    "lat": 43.4618,
+    "lon": -3.8044,
+    "eta_utc": "2026-12-10T10:00:00Z",
+    "eta_perth": "10 Dec 2026, 6:00pm AWST",
     "confirmed": true,
     "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)"
   },
   "previous_ais_destination": {
-    "name": "Zeebrugge",
-    "locode": "BEZEE",
-    "eta_utc": "2026-11-27T13:00:00Z",
-    "eta_perth": "27 Nov 2026, 9:00pm AWST",
-    "note": "AIS destination earlier on 27 Nov. The ship turned north at about 6:20pm AWST and did not call."
+    "name": "Southampton",
+    "locode": "GBSOU",
+    "eta_utc": "2026-12-08T10:00:00Z",
+    "eta_perth": "8 Dec 2026, 6:00pm AWST",
+    "note": "AIS destination until the call at Southampton. The ship arrived there on the evening of 8 Dec and sailed at 6:00am AWST on 9 Dec."
   },
   "ports": [
     {
@@ -151,11 +151,11 @@
       "lat": 50.8965,
       "lon": -1.3968,
       "locode": "GBSOU",
-      "role": "next",
+      "role": "prior_ship_call",
       "eta": "2026-12-08",
       "etd": "2026-12-08",
-      "date_label": "8 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129, 8 Dec. AIS destination, ETA 8 Dec 2026, 6:00pm AWST.",
+      "date_label": "Sailed 9 Dec",
+      "detail": "Arrived 8 Dec 2026, 8:35pm AWST. Sailed 9 Dec 2026, 6:00am AWST. H\u00f6egh published call, 8 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
@@ -169,11 +169,11 @@
       "lat": 43.4618,
       "lon": -3.8044,
       "locode": "ESSDR",
-      "role": "scheduled",
+      "role": "next",
       "eta": "2026-12-10",
       "etd": "2026-12-11",
       "date_label": "10\u201311 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Same-day call, 11 Dec 2026.",
+      "detail": "H\u00f6egh published schedule, voyage 129, 10\u201311 Dec. AIS destination, ETA 10 Dec 2026, 6:00pm AWST.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
@@ -7252,79 +7252,220 @@
         {
           "lat": 50.885152,
           "lon": -1.399735
+        },
+        {
+          "lat": 50.886407,
+          "lon": -1.400302
+        },
+        {
+          "lat": 50.889223,
+          "lon": -1.399753
+        },
+        {
+          "lat": 50.890378,
+          "lon": -1.399327
+        },
+        {
+          "lat": 50.891452,
+          "lon": -1.398892
+        },
+        {
+          "lat": 50.891762,
+          "lon": -1.398683
+        },
+        {
+          "lat": 50.890637,
+          "lon": -1.39922
+        },
+        {
+          "lat": 50.887903,
+          "lon": -1.401405
+        },
+        {
+          "lat": 50.886502,
+          "lon": -1.402192
+        },
+        {
+          "lat": 50.8814,
+          "lon": -1.395247
+        },
+        {
+          "lat": 50.870993,
+          "lon": -1.379557
+        },
+        {
+          "lat": 50.85933,
+          "lon": -1.357375
+        },
+        {
+          "lat": 50.849613,
+          "lon": -1.338458
+        },
+        {
+          "lat": 50.84097,
+          "lon": -1.326712
+        },
+        {
+          "lat": 50.830038,
+          "lon": -1.313385
+        },
+        {
+          "lat": 50.815388,
+          "lon": -1.29447
+        },
+        {
+          "lat": 50.799592,
+          "lon": -1.299575
+        },
+        {
+          "lat": 50.783867,
+          "lon": -1.311688
+        },
+        {
+          "lat": 50.776503,
+          "lon": -1.288525
+        },
+        {
+          "lat": 50.770127,
+          "lon": -1.259422
+        },
+        {
+          "lat": 50.763805,
+          "lon": -1.225935
+        },
+        {
+          "lat": 50.761258,
+          "lon": -1.19316
+        },
+        {
+          "lat": 50.760153,
+          "lon": -1.159185
+        },
+        {
+          "lat": 50.756028,
+          "lon": -1.127835
+        },
+        {
+          "lat": 50.745582,
+          "lon": -1.096798
+        },
+        {
+          "lat": 50.736083,
+          "lon": -1.06902
+        },
+        {
+          "lat": 50.72629,
+          "lon": -1.039198
+        },
+        {
+          "lat": 50.717397,
+          "lon": -1.007815
+        },
+        {
+          "lat": 50.707342,
+          "lon": -0.980683
+        },
+        {
+          "lat": 50.690515,
+          "lon": -0.960923
+        },
+        {
+          "lat": 50.676857,
+          "lon": -0.947952
+        },
+        {
+          "lat": 50.667068,
+          "lon": -0.939862
+        },
+        {
+          "lat": 50.652188,
+          "lon": -0.937458
+        },
+        {
+          "lat": 50.629778,
+          "lon": -0.939988
+        },
+        {
+          "lat": 50.60879,
+          "lon": -0.954237
+        },
+        {
+          "lat": 50.585235,
+          "lon": -0.970485
+        },
+        {
+          "lat": 50.562697,
+          "lon": -0.987992
+        },
+        {
+          "lat": 50.540062,
+          "lon": -1.010925
+        },
+        {
+          "lat": 50.53612,
+          "lon": -1.014972
         }
       ],
-      "distance_nm": 1604.4
+      "distance_nm": 1638.1
     },
     "to_next_port": {
-      "label": "Predicted path to Southampton",
+      "label": "Predicted path to Santander",
       "style": "dashed",
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 50.885152,
-          "lon": -1.399735
+          "lat": 50.53612,
+          "lon": -1.014972
         },
         {
-          "lat": 50.8965,
-          "lon": -1.3968
+          "lat": 50.53394,
+          "lon": -1.01726
+        },
+        {
+          "lat": 50.114431,
+          "lon": -1.7166
+        },
+        {
+          "lat": 49.873662,
+          "lon": -3.071187
+        },
+        {
+          "lat": 48.74429,
+          "lon": -5.493938
+        },
+        {
+          "lat": 48.554206,
+          "lon": -5.657413
+        },
+        {
+          "lat": 48.174067,
+          "lon": -5.206222
+        },
+        {
+          "lat": 47.95557,
+          "lon": -4.898889
+        },
+        {
+          "lat": 43.4662,
+          "lon": -3.75552
+        },
+        {
+          "lat": 43.44639,
+          "lon": -3.80942
+        },
+        {
+          "lat": 43.4618,
+          "lon": -3.8044
         }
       ],
-      "distance_nm": 0.7
+      "distance_nm": 545.3
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
       "style": "dashed",
-      "source": "H\u00f6egh sailing schedule for voyage 129 from Southampton to Fremantle, then a short hop to Sausageworx Garage, Burswood. Sea-lane via the English Channel, Bay of Biscay, West Africa and the Cape of Good Hope.",
-      "distance_nm": 11666.7,
+      "source": "H\u00f6egh sailing schedule for voyage 129 from Santander to Fremantle, then a short hop to Sausageworx Garage, Burswood. Sea-lane via the Bay of Biscay, West Africa and the Cape of Good Hope.",
+      "distance_nm": 11000.3,
       "points": [
-        {
-          "lat": 50.8965,
-          "lon": -1.3968,
-          "note": "Southampton"
-        },
-        {
-          "lat": 50.7,
-          "lon": -1.55
-        },
-        {
-          "lat": 50.45,
-          "lon": -1.6
-        },
-        {
-          "lat": 50.2,
-          "lon": -2.0
-        },
-        {
-          "lat": 49.5,
-          "lon": -4.5
-        },
-        {
-          "lat": 48.7,
-          "lon": -5.8,
-          "note": "Ushant"
-        },
-        {
-          "lat": 47.0,
-          "lon": -7.0
-        },
-        {
-          "lat": 45.0,
-          "lon": -7.8,
-          "note": "Bay of Biscay"
-        },
-        {
-          "lat": 44.0,
-          "lon": -6.0
-        },
-        {
-          "lat": 43.7,
-          "lon": -4.5
-        },
-        {
-          "lat": 43.62,
-          "lon": -3.85
-        },
         {
           "lat": 43.4618,
           "lon": -3.8044,
@@ -7468,13 +7609,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 1604.4,
-    "remaining_nm": 11667.4,
-    "total_nm": 13271.8,
-    "progress_pct": 12.1,
-    "days_to_fremantle": 37,
+    "travelled_nm": 1638.1,
+    "remaining_nm": 11545.6,
+    "total_nm": 13183.7,
+    "progress_pct": 12.4,
+    "days_to_fremantle": 36,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Southampton and H\u00f6egh's published voyage 129 schedule from Southampton to Fremantle, then a short hop to Burswood."
+    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Santander and H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
