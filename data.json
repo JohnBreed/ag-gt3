@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T08:30:49Z",
-  "as_of_perth": "10 Dec 2026, 4:30pm AWST",
+  "as_of_utc": "2026-12-10T10:22:41Z",
+  "as_of_perth": "10 Dec 2026, 6:22pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-10T08:30:49Z",
-    "perth": "10 Dec 2026, 4:30pm AWST",
-    "lat": 43.55157,
-    "lon": -3.752032,
-    "cog": 176.3,
-    "sog_kn": 6.3,
-    "source": "vesselfinder_ml",
-    "status": "Under way",
-    "area": "Approaches to Santander",
+    "ts_utc": "2026-12-10T10:22:41Z",
+    "perth": "10 Dec 2026, 6:22pm AWST",
+    "lat": 43.44252,
+    "lon": -3.824938,
+    "cog": 244.7,
+    "sog_kn": 0.0,
+    "source": "vesselfinder_click",
+    "status": "Moored",
+    "area": "Santander",
     "destination_ais": "GBSOU>ESSDR",
     "destination_name": "Santander",
     "destination_locode": "ESSDR"
@@ -61,9 +61,12 @@
     "lat": 43.4618,
     "lon": -3.8044,
     "eta_utc": "2026-12-10T09:00:00Z",
-    "eta_perth": "10 Dec 2026, 5:00pm AWST",
+    "eta_perth": "Arrived 10 Dec 2026, 6:10pm AWST",
     "confirmed": true,
-    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3)"
+    "confirmation": "AIS destination on VesselFinder (vi2/click); navigational status moored",
+    "arrived": true,
+    "ata_utc": "2026-12-10T10:10:41Z",
+    "ata_perth": "10 Dec 2026, 6:10pm AWST"
   },
   "previous_ais_destination": {
     "name": "Southampton",
@@ -169,11 +172,11 @@
       "lat": 43.4618,
       "lon": -3.8044,
       "locode": "ESSDR",
-      "role": "next",
+      "role": "current",
       "eta": "2026-12-10",
       "etd": "2026-12-10",
-      "date_label": "10 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129, 10 Dec. AIS destination, ETA 10 Dec 2026, 5:00pm AWST.",
+      "date_label": "Arrived 10 Dec",
+      "detail": "Moored at Santander. Stationary since 10 Dec 2026, 6:10pm AWST. AIS destination still Santander; the AIS ETA of 10 Dec 2026, 5:00pm AWST has passed. H\u00f6egh published schedule, voyage 129, 10 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
@@ -8898,39 +8901,91 @@
           "lon": -3.752008
         },
         {
-          "lat": 43.55157,
-          "lon": -3.752032
+          "lat": 43.542088,
+          "lon": -3.751348
+        },
+        {
+          "lat": 43.533125,
+          "lon": -3.750842
+        },
+        {
+          "lat": 43.525643,
+          "lon": -3.750357
+        },
+        {
+          "lat": 43.518358,
+          "lon": -3.74986
+        },
+        {
+          "lat": 43.51011,
+          "lon": -3.749167
+        },
+        {
+          "lat": 43.498005,
+          "lon": -3.74819
+        },
+        {
+          "lat": 43.48794,
+          "lon": -3.748143
+        },
+        {
+          "lat": 43.479362,
+          "lon": -3.748328
+        },
+        {
+          "lat": 43.466795,
+          "lon": -3.756557
+        },
+        {
+          "lat": 43.46026,
+          "lon": -3.776038
+        },
+        {
+          "lat": 43.457695,
+          "lon": -3.795812
+        },
+        {
+          "lat": 43.452258,
+          "lon": -3.808402
+        },
+        {
+          "lat": 43.44558,
+          "lon": -3.812867
+        },
+        {
+          "lat": 43.44324,
+          "lon": -3.811965
+        },
+        {
+          "lat": 43.443298,
+          "lon": -3.814815
+        },
+        {
+          "lat": 43.442858,
+          "lon": -3.821822
+        },
+        {
+          "lat": 43.442627,
+          "lon": -3.82471
+        },
+        {
+          "lat": 43.44252,
+          "lon": -3.824938
         }
       ],
-      "distance_nm": 2184.6
+      "distance_nm": 2193.3
     },
     "to_next_port": {
-      "label": "Predicted path to Santander",
+      "label": "Alongside at Santander",
       "style": "dashed",
-      "source": "VesselFinder dm3 predicted route to the AIS destination",
+      "source": "Ship is moored at Santander; predicted approach path no longer used",
       "points": [
         {
-          "lat": 43.55157,
-          "lon": -3.752032
-        },
-        {
-          "lat": 43.55045,
-          "lon": -3.75194
-        },
-        {
-          "lat": 43.4662,
-          "lon": -3.75552
-        },
-        {
-          "lat": 43.44639,
-          "lon": -3.80942
-        },
-        {
-          "lat": 43.4618,
-          "lon": -3.8044
+          "lat": 43.44252,
+          "lon": -3.824938
         }
       ],
-      "distance_nm": 8.7
+      "distance_nm": 0.0
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -9081,13 +9136,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 2184.6,
-    "remaining_nm": 11009.0,
+    "travelled_nm": 2193.3,
+    "remaining_nm": 11000.3,
     "total_nm": 13193.6,
     "progress_pct": 16.6,
     "days_to_fremantle": 34,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Santander and H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood."
+    "remaining_note": "Remaining distance is an estimate along H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood. The ship is moored at Santander."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
