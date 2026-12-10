@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T06:21:16Z",
-  "as_of_perth": "10 Dec 2026, 2:21pm AWST",
+  "as_of_utc": "2026-12-10T08:30:49Z",
+  "as_of_perth": "10 Dec 2026, 4:30pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-10T06:21:16Z",
-    "perth": "10 Dec 2026, 2:21pm AWST",
-    "lat": 43.867725,
-    "lon": -3.898227,
-    "cog": 163.8,
-    "sog_kn": 16.9,
+    "ts_utc": "2026-12-10T08:30:49Z",
+    "perth": "10 Dec 2026, 4:30pm AWST",
+    "lat": 43.55157,
+    "lon": -3.752032,
+    "cog": 176.3,
+    "sog_kn": 6.3,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "Bay of Biscay, southbound for Santander",
+    "area": "Approaches to Santander",
     "destination_ais": "GBSOU>ESSDR",
     "destination_name": "Santander",
     "destination_locode": "ESSDR"
@@ -134,16 +134,16 @@
       "lon": 3.207,
       "locode": "BEZEE",
       "role": "prior_ship_call",
-      "eta": "2026-12-02",
-      "etd": "2026-12-05",
+      "eta": "2026-12-04",
+      "etd": "2026-12-07",
       "date_label": "Sailed 8 Dec",
-      "detail": "Arrived 5 Dec 2026, 5:48pm AWST. Sailed 8 Dec 2026, 6:04am AWST. H\u00f6egh published call, 2\u20135 Dec.",
+      "detail": "Arrived 5 Dec 2026, 5:48pm AWST. Sailed 8 Dec 2026, 6:04am AWST. H\u00f6egh published call, 4\u20137 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 10,
       "label_dy": 16,
-      "hoegh_api_eta": "2026-12-02",
-      "hoegh_api_etd": "2026-12-05"
+      "hoegh_api_eta": "2026-12-04",
+      "hoegh_api_etd": "2026-12-07"
     },
     {
       "id": "southampton",
@@ -8792,9 +8792,117 @@
         {
           "lat": 43.867725,
           "lon": -3.898227
+        },
+        {
+          "lat": 43.850298,
+          "lon": -3.89094
+        },
+        {
+          "lat": 43.828438,
+          "lon": -3.882082
+        },
+        {
+          "lat": 43.806407,
+          "lon": -3.872565
+        },
+        {
+          "lat": 43.78404,
+          "lon": -3.862942
+        },
+        {
+          "lat": 43.761133,
+          "lon": -3.852788
+        },
+        {
+          "lat": 43.738518,
+          "lon": -3.842585
+        },
+        {
+          "lat": 43.715803,
+          "lon": -3.832383
+        },
+        {
+          "lat": 43.694037,
+          "lon": -3.822693
+        },
+        {
+          "lat": 43.673062,
+          "lon": -3.813467
+        },
+        {
+          "lat": 43.650905,
+          "lon": -3.803888
+        },
+        {
+          "lat": 43.631,
+          "lon": -3.795425
+        },
+        {
+          "lat": 43.61828,
+          "lon": -3.787913
+        },
+        {
+          "lat": 43.61018,
+          "lon": -3.781498
+        },
+        {
+          "lat": 43.605573,
+          "lon": -3.77944
+        },
+        {
+          "lat": 43.601247,
+          "lon": -3.774125
+        },
+        {
+          "lat": 43.592098,
+          "lon": -3.766555
+        },
+        {
+          "lat": 43.583958,
+          "lon": -3.761778
+        },
+        {
+          "lat": 43.577738,
+          "lon": -3.757802
+        },
+        {
+          "lat": 43.573232,
+          "lon": -3.755133
+        },
+        {
+          "lat": 43.569565,
+          "lon": -3.753237
+        },
+        {
+          "lat": 43.566432,
+          "lon": -3.752488
+        },
+        {
+          "lat": 43.563737,
+          "lon": -3.752493
+        },
+        {
+          "lat": 43.562275,
+          "lon": -3.752667
+        },
+        {
+          "lat": 43.561865,
+          "lon": -3.752502
+        },
+        {
+          "lat": 43.558458,
+          "lon": -3.752522
+        },
+        {
+          "lat": 43.55129,
+          "lon": -3.752008
+        },
+        {
+          "lat": 43.55157,
+          "lon": -3.752032
         }
       ],
-      "distance_nm": 2164.4
+      "distance_nm": 2184.6
     },
     "to_next_port": {
       "label": "Predicted path to Santander",
@@ -8802,8 +8910,12 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 43.867725,
-          "lon": -3.898227
+          "lat": 43.55157,
+          "lon": -3.752032
+        },
+        {
+          "lat": 43.55045,
+          "lon": -3.75194
         },
         {
           "lat": 43.4662,
@@ -8818,7 +8930,7 @@
           "lon": -3.8044
         }
       ],
-      "distance_nm": 28.5
+      "distance_nm": 8.7
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -8969,10 +9081,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 2164.4,
-    "remaining_nm": 11028.8,
-    "total_nm": 13193.2,
-    "progress_pct": 16.4,
+    "travelled_nm": 2184.6,
+    "remaining_nm": 11009.0,
+    "total_nm": 13193.6,
+    "progress_pct": 16.6,
     "days_to_fremantle": 34,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Santander and H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood."
