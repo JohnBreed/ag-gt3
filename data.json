@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T02:16:04Z",
-  "as_of_perth": "10 Dec 2026, 10:16am AWST",
+  "as_of_utc": "2026-12-10T04:17:31Z",
+  "as_of_perth": "10 Dec 2026, 12:17pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,11 +42,11 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-10T02:16:04Z",
-    "perth": "10 Dec 2026, 10:16am AWST",
-    "lat": 44.988655,
-    "lon": -4.355738,
-    "cog": 162.5,
+    "ts_utc": "2026-12-10T04:17:31Z",
+    "perth": "10 Dec 2026, 12:17pm AWST",
+    "lat": 44.441483,
+    "lon": -4.127458,
+    "cog": 169.0,
     "sog_kn": 17.2,
     "source": "vesselfinder_ml",
     "status": "Under way",
@@ -8592,9 +8592,109 @@
         {
           "lat": 44.988655,
           "lon": -4.355738
+        },
+        {
+          "lat": 44.969117,
+          "lon": -4.347322
+        },
+        {
+          "lat": 44.943693,
+          "lon": -4.336057
+        },
+        {
+          "lat": 44.922807,
+          "lon": -4.326303
+        },
+        {
+          "lat": 44.901002,
+          "lon": -4.316387
+        },
+        {
+          "lat": 44.878075,
+          "lon": -4.306173
+        },
+        {
+          "lat": 44.855637,
+          "lon": -4.296623
+        },
+        {
+          "lat": 44.827132,
+          "lon": -4.284477
+        },
+        {
+          "lat": 44.81106,
+          "lon": -4.277577
+        },
+        {
+          "lat": 44.78738,
+          "lon": -4.267178
+        },
+        {
+          "lat": 44.762433,
+          "lon": -4.25577
+        },
+        {
+          "lat": 44.746712,
+          "lon": -4.248267
+        },
+        {
+          "lat": 44.719458,
+          "lon": -4.235053
+        },
+        {
+          "lat": 44.696958,
+          "lon": -4.224532
+        },
+        {
+          "lat": 44.670247,
+          "lon": -4.21291
+        },
+        {
+          "lat": 44.652687,
+          "lon": -4.205447
+        },
+        {
+          "lat": 44.624695,
+          "lon": -4.193872
+        },
+        {
+          "lat": 44.607093,
+          "lon": -4.18658
+        },
+        {
+          "lat": 44.579988,
+          "lon": -4.175383
+        },
+        {
+          "lat": 44.562757,
+          "lon": -4.168487
+        },
+        {
+          "lat": 44.538202,
+          "lon": -4.158777
+        },
+        {
+          "lat": 44.517313,
+          "lon": -4.15022
+        },
+        {
+          "lat": 44.490522,
+          "lon": -4.14101
+        },
+        {
+          "lat": 44.46958,
+          "lon": -4.135048
+        },
+        {
+          "lat": 44.446655,
+          "lon": -4.128825
+        },
+        {
+          "lat": 44.441483,
+          "lon": -4.127458
         }
       ],
-      "distance_nm": 2094.2
+      "distance_nm": 2128.5
     },
     "to_next_port": {
       "label": "Predicted path to Santander",
@@ -8602,8 +8702,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 44.988655,
-          "lon": -4.355738
+          "lat": 44.441483,
+          "lon": -4.127458
         },
         {
           "lat": 43.4662,
@@ -8618,7 +8718,7 @@
           "lon": -3.8044
         }
       ],
-      "distance_nm": 98.6
+      "distance_nm": 64.3
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -8769,10 +8869,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 2094.2,
-    "remaining_nm": 11098.9,
+    "travelled_nm": 2128.5,
+    "remaining_nm": 11064.6,
     "total_nm": 13193.1,
-    "progress_pct": 15.9,
+    "progress_pct": 16.1,
     "days_to_fremantle": 34,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Santander and H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood."
@@ -8783,7 +8883,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "10 Dec 2026, 10:16am AWST",
+    "retrieved_perth": "10 Dec 2026, 12:21pm AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201315 Jan 2027."
   },
   "markers": {
