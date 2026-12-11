@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T12:14:18Z",
-  "as_of_perth": "10 Dec 2026, 8:14pm AWST",
+  "as_of_utc": "2026-12-11T00:25:58Z",
+  "as_of_perth": "11 Dec 2026, 8:25am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,38 +42,36 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-10T12:14:18Z",
-    "perth": "10 Dec 2026, 8:14pm AWST",
-    "lat": 43.442527,
-    "lon": -3.824898,
-    "cog": 4.0,
-    "sog_kn": 0.0,
+    "ts_utc": "2026-12-11T00:25:58Z",
+    "perth": "11 Dec 2026, 8:25am AWST",
+    "lat": 43.623272,
+    "lon": -4.307825,
+    "cog": 282.0,
+    "sog_kn": 16.1,
     "source": "vesselfinder_click",
-    "status": "Moored",
-    "area": "Santander",
-    "destination_ais": "GBSOU>ESSDR",
-    "destination_name": "Santander",
-    "destination_locode": "ESSDR"
+    "status": "Under way",
+    "area": "Bay of Biscay, westbound from Santander",
+    "destination_ais": "ESSDR>ZAPLZ",
+    "destination_name": "Port Elizabeth",
+    "destination_locode": "ZAPLZ"
   },
   "next_port": {
-    "name": "Santander",
-    "locode": "ESSDR",
-    "lat": 43.4618,
-    "lon": -3.8044,
-    "eta_utc": "2026-12-10T09:00:00Z",
-    "eta_perth": "Arrived 10 Dec 2026, 6:10pm AWST",
+    "name": "Port Elizabeth",
+    "locode": "ZAPLZ",
+    "lat": -33.961,
+    "lon": 25.619,
+    "eta_utc": "2026-12-27T05:00:00Z",
+    "eta_perth": "27 Dec 2026, 1:00pm AWST",
     "confirmed": true,
-    "confirmation": "AIS destination on VesselFinder (vi2/click); navigational status moored",
-    "arrived": true,
-    "ata_utc": "2026-12-10T10:10:41Z",
-    "ata_perth": "10 Dec 2026, 6:10pm AWST"
+    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3): ESSDR>ZAPLZ, next port Port Elizabeth",
+    "arrived": false
   },
   "previous_ais_destination": {
-    "name": "Southampton",
-    "locode": "GBSOU",
-    "eta_utc": "2026-12-08T10:00:00Z",
-    "eta_perth": "8 Dec 2026, 6:00pm AWST",
-    "note": "AIS destination until the call at Southampton. The ship arrived there on the evening of 8 Dec and sailed at 6:00am AWST on 9 Dec."
+    "name": "Santander",
+    "locode": "ESSDR",
+    "eta_utc": "2026-12-10T09:00:00Z",
+    "eta_perth": "10 Dec 2026, 5:00pm AWST",
+    "note": "AIS destination until the call at Santander. The ship was moored there from 10 Dec 2026, 6:10pm AWST and sailed at 6:20am AWST on 11 Dec."
   },
   "ports": [
     {
@@ -172,11 +170,11 @@
       "lat": 43.4618,
       "lon": -3.8044,
       "locode": "ESSDR",
-      "role": "current",
+      "role": "prior_ship_call",
       "eta": "2026-12-10",
       "etd": "2026-12-10",
-      "date_label": "Arrived 10 Dec",
-      "detail": "Moored at Santander. Stationary since 10 Dec 2026, 6:10pm AWST. AIS destination still Santander; the AIS ETA of 10 Dec 2026, 5:00pm AWST has passed. H\u00f6egh published schedule, voyage 129, 10 Dec.",
+      "date_label": "Sailed 11 Dec",
+      "detail": "Arrived 10 Dec 2026, 6:10pm AWST. Sailed 11 Dec 2026, 6:20am AWST. H\u00f6egh published schedule, voyage 129, 10 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
@@ -190,11 +188,11 @@
       "lat": -33.961,
       "lon": 25.619,
       "locode": "ZAPLZ",
-      "role": "scheduled",
+      "role": "next",
       "eta": "2026-12-26",
       "etd": "2026-12-27",
       "date_label": "26\u201327 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Window 26\u201327 Dec.",
+      "detail": "Next port on AIS (destination ESSDR>ZAPLZ). AIS ETA 27 Dec 2026, 1:00pm AWST. H\u00f6egh published schedule, voyage 129, 26\u201327 Dec.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "end",
       "label_dx": -9,
@@ -8969,23 +8967,191 @@
           "lon": -3.82471
         },
         {
-          "lat": 43.44252,
-          "lon": -3.824938
+          "lat": 43.443088,
+          "lon": -3.823945
+        },
+        {
+          "lat": 43.443282,
+          "lon": -3.817088
+        },
+        {
+          "lat": 43.449298,
+          "lon": -3.810668
+        },
+        {
+          "lat": 43.456702,
+          "lon": -3.800443
+        },
+        {
+          "lat": 43.459048,
+          "lon": -3.783365
+        },
+        {
+          "lat": 43.46168,
+          "lon": -3.767778
+        },
+        {
+          "lat": 43.468738,
+          "lon": -3.752458
+        },
+        {
+          "lat": 43.481875,
+          "lon": -3.748135
+        },
+        {
+          "lat": 43.501875,
+          "lon": -3.748967
+        },
+        {
+          "lat": 43.517597,
+          "lon": -3.765788
+        },
+        {
+          "lat": 43.533188,
+          "lon": -3.789937
+        },
+        {
+          "lat": 43.547318,
+          "lon": -3.813722
+        },
+        {
+          "lat": 43.55739,
+          "lon": -3.835248
+        },
+        {
+          "lat": 43.564128,
+          "lon": -3.870323
+        },
+        {
+          "lat": 43.568427,
+          "lon": -3.900655
+        },
+        {
+          "lat": 43.572968,
+          "lon": -3.932335
+        },
+        {
+          "lat": 43.576455,
+          "lon": -3.962437
+        },
+        {
+          "lat": 43.579908,
+          "lon": -3.99376
+        },
+        {
+          "lat": 43.583337,
+          "lon": -4.025558
+        },
+        {
+          "lat": 43.58677,
+          "lon": -4.056928
+        },
+        {
+          "lat": 43.590535,
+          "lon": -4.088837
+        },
+        {
+          "lat": 43.595012,
+          "lon": -4.119358
+        },
+        {
+          "lat": 43.599443,
+          "lon": -4.150428
+        },
+        {
+          "lat": 43.604067,
+          "lon": -4.18129
+        },
+        {
+          "lat": 43.608512,
+          "lon": -4.2114
+        },
+        {
+          "lat": 43.613372,
+          "lon": -4.243015
+        },
+        {
+          "lat": 43.617832,
+          "lon": -4.272685
+        },
+        {
+          "lat": 43.62243,
+          "lon": -4.30226
+        },
+        {
+          "lat": 43.623272,
+          "lon": -4.307825
         }
       ],
-      "distance_nm": 2193.3
+      "distance_nm": 2225.0
     },
     "to_next_port": {
-      "label": "Alongside at Santander",
+      "label": "Predicted path to Port Elizabeth",
       "style": "dashed",
-      "source": "Ship is moored at Santander; predicted approach path no longer used",
+      "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 43.44252,
-          "lon": -3.824938
+          "lat": 43.623272,
+          "lon": -4.307825
+        },
+        {
+          "lat": 43.833224,
+          "lon": -8.004506
+        },
+        {
+          "lat": 43.375905,
+          "lon": -9.580813
+        },
+        {
+          "lat": 42.936842,
+          "lon": -10.091523
+        },
+        {
+          "lat": 27.191026,
+          "lon": -15.298828
+        },
+        {
+          "lat": 21.658419,
+          "lon": -18.060608
+        },
+        {
+          "lat": 11.565631,
+          "lon": -17.964712
+        },
+        {
+          "lat": -34.354739,
+          "lon": 18.247787
+        },
+        {
+          "lat": -34.660292,
+          "lon": 18.843935
+        },
+        {
+          "lat": -34.916269,
+          "lon": 19.646144
+        },
+        {
+          "lat": -34.980438,
+          "lon": 19.847638
+        },
+        {
+          "lat": -34.672109,
+          "lon": 25.410192
+        },
+        {
+          "lat": -34.263647,
+          "lon": 25.78994
+        },
+        {
+          "lat": -33.909539,
+          "lon": 25.739148
+        },
+        {
+          "lat": -33.95287,
+          "lon": 25.63945
         }
       ],
-      "distance_nm": 0.0
+      "distance_nm": 6083.1
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -9136,13 +9302,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 2193.3,
-    "remaining_nm": 11000.3,
-    "total_nm": 13193.6,
-    "progress_pct": 16.6,
-    "days_to_fremantle": 34,
+    "travelled_nm": 2225.0,
+    "remaining_nm": 10822.7,
+    "total_nm": 13047.7,
+    "progress_pct": 17.1,
+    "days_to_fremantle": 33,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along H\u00f6egh's published voyage 129 schedule from Santander to Fremantle, then a short hop to Burswood. The ship is moored at Santander."
+    "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Port Elizabeth and H\u00f6egh's published voyage 129 schedule from Port Elizabeth to Fremantle, then a short hop to Burswood."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
