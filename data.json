@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-11T04:20:34Z",
-  "as_of_perth": "11 Dec 2026, 12:20pm AWST",
+  "as_of_utc": "2026-12-11T04:22:10Z",
+  "as_of_perth": "11 Dec 2026, 12:22pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,12 +42,12 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-11T04:20:34Z",
-    "perth": "11 Dec 2026, 12:20pm AWST",
-    "lat": 43.82776,
-    "lon": -5.730678,
-    "cog": 282.1,
-    "sog_kn": 17.2,
+    "ts_utc": "2026-12-11T04:22:10Z",
+    "perth": "11 Dec 2026, 12:22pm AWST",
+    "lat": 43.829303,
+    "lon": -5.74043,
+    "cog": 281.6,
+    "sog_kn": 16.9,
     "source": "vesselfinder_click",
     "status": "Under way",
     "area": "Bay of Biscay, westbound from Santander",
@@ -9277,9 +9277,13 @@
         {
           "lat": 43.82776,
           "lon": -5.730678
+        },
+        {
+          "lat": 43.829303,
+          "lon": -5.74043
         }
       ],
-      "distance_nm": 2287.9
+      "distance_nm": 2288.4
     },
     "to_next_port": {
       "label": "Predicted path to Port Elizabeth",
@@ -9287,8 +9291,8 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": 43.82776,
-          "lon": -5.730678
+          "lat": 43.829303,
+          "lon": -5.74043
         },
         {
           "lat": 43.833224,
@@ -9347,7 +9351,7 @@
           "lon": 25.63945
         }
       ],
-      "distance_nm": 6020.7
+      "distance_nm": 6020.3
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -9498,9 +9502,9 @@
     }
   },
   "distance": {
-    "travelled_nm": 2287.9,
-    "remaining_nm": 10760.3,
-    "total_nm": 13048.2,
+    "travelled_nm": 2288.4,
+    "remaining_nm": 10759.9,
+    "total_nm": 13048.3,
     "progress_pct": 17.5,
     "days_to_fremantle": 33,
     "remaining_is_estimate": true,
