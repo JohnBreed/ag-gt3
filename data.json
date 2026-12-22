@@ -208,15 +208,15 @@
       "locode": "ZADUR",
       "role": "scheduled",
       "eta": "2026-12-28",
-      "etd": "2026-12-31",
-      "date_label": "28\u201331 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129. Window 28\u201331 Dec.",
+      "etd": "2027-01-02",
+      "date_label": "28 Dec\u20132 Jan",
+      "detail": "H\u00f6egh published schedule, voyage 129. Window 28 Dec\u20132 Jan.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 9,
       "label_dy": 4,
       "hoegh_api_eta": "2026-12-28",
-      "hoegh_api_etd": "2026-12-31"
+      "hoegh_api_etd": "2027-01-02"
     },
     {
       "id": "fremantle",
@@ -14636,7 +14636,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "17 Dec 2026, 7:44am AWST",
+    "retrieved_perth": "22 Dec 2026, 10:11am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201315 Jan 2027."
   },
   "markers": {
