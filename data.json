@@ -17479,6 +17479,18 @@
     "retrieved_perth": "27 Dec 2026, 10:12am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201315 Jan 2027."
   },
+  "fremantle_berth": {
+    "status": "Planned",
+    "berth": "H Berth, Victoria Quay",
+    "arrival_planned_awst": "13 Jan 2027, 1:00am AWST",
+    "departure_planned_awst": "14 Jan 2027, 7:00am AWST",
+    "agent": "Seaway Agencies",
+    "last_port": "Durban",
+    "last_checked_perth": "27 Dec 2026, 2:58pm AWST",
+    "source_label": "Fremantle Ports \u2013 Expected Movements",
+    "source_url": "https://voyager.fremantleports.com.au/webx/",
+    "source_hint": "Menu \u2192 Public \u2192 Expected Movements"
+  },
   "markers": {
     "john": {
       "lat": -31.95,
