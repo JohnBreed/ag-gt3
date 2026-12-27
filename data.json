@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-26T02:13:42Z",
-  "as_of_perth": "26 Dec 2026, 10:13am AWST",
+  "as_of_utc": "2026-12-26T03:51:54Z",
+  "as_of_perth": "26 Dec 2026, 11:51am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-26T02:13:42Z",
-    "perth": "26 Dec 2026, 10:13am AWST",
-    "lat": -34.968185,
-    "lon": 20.034018,
-    "cog": 98.0,
-    "sog_kn": 15.5,
+    "ts_utc": "2026-12-26T03:51:54Z",
+    "perth": "26 Dec 2026, 11:51am AWST",
+    "lat": -34.886597,
+    "lon": 20.509753,
+    "cog": 65.4,
+    "sog_kn": 15.8,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "Off Cape Agulhas, heading east for Port Elizabeth",
+    "area": "Off the south coast of South Africa, east of Cape Agulhas, heading northeast for Port Elizabeth",
     "destination_ais": "ESSDR>ZAPLZ",
     "destination_name": "Port Elizabeth",
     "destination_locode": "ZAPLZ"
@@ -17189,9 +17189,93 @@
         {
           "lat": -34.968185,
           "lon": 20.034018
+        },
+        {
+          "lat": -34.968953,
+          "lon": 20.040465
+        },
+        {
+          "lat": -34.971923,
+          "lon": 20.065232
+        },
+        {
+          "lat": -34.972003,
+          "lon": 20.089415
+        },
+        {
+          "lat": -34.97179,
+          "lon": 20.114655
+        },
+        {
+          "lat": -34.971428,
+          "lon": 20.140377
+        },
+        {
+          "lat": -34.970962,
+          "lon": 20.164287
+        },
+        {
+          "lat": -34.970275,
+          "lon": 20.18971
+        },
+        {
+          "lat": -34.969537,
+          "lon": 20.215702
+        },
+        {
+          "lat": -34.968685,
+          "lon": 20.240595
+        },
+        {
+          "lat": -34.967175,
+          "lon": 20.266352
+        },
+        {
+          "lat": -34.961613,
+          "lon": 20.290882
+        },
+        {
+          "lat": -34.954843,
+          "lon": 20.315222
+        },
+        {
+          "lat": -34.947738,
+          "lon": 20.337987
+        },
+        {
+          "lat": -34.939372,
+          "lon": 20.361125
+        },
+        {
+          "lat": -34.931082,
+          "lon": 20.38416
+        },
+        {
+          "lat": -34.922692,
+          "lon": 20.40806
+        },
+        {
+          "lat": -34.914653,
+          "lon": 20.431343
+        },
+        {
+          "lat": -34.906513,
+          "lon": 20.454782
+        },
+        {
+          "lat": -34.898475,
+          "lon": 20.477393
+        },
+        {
+          "lat": -34.889423,
+          "lon": 20.502073
+        },
+        {
+          "lat": -34.886597,
+          "lon": 20.509753
         }
       ],
-      "distance_nm": 8139.8
+      "distance_nm": 8164.2
     },
     "to_next_port": {
       "label": "Predicted path to Port Elizabeth",
@@ -17199,12 +17283,12 @@
       "source": "VesselFinder dm3 predicted route to the AIS destination",
       "points": [
         {
-          "lat": -34.968185,
-          "lon": 20.034018
+          "lat": -34.886597,
+          "lon": 20.509753
         },
         {
-          "lat": -34.96876,
-          "lon": 20.03898
+          "lat": -34.937868,
+          "lon": 20.355083
         },
         {
           "lat": -34.672109,
@@ -17227,7 +17311,7 @@
           "lon": 25.619
         }
       ],
-      "distance_nm": 324.6
+      "distance_nm": 317.0
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -17378,10 +17462,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 8139.8,
-    "remaining_nm": 5064.2,
-    "total_nm": 13204.0,
-    "progress_pct": 61.6,
+    "travelled_nm": 8164.2,
+    "remaining_nm": 5056.6,
+    "total_nm": 13220.8,
+    "progress_pct": 61.8,
     "days_to_fremantle": 18,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along VesselFinder's predicted path to Port Elizabeth and H\u00f6egh's published voyage 129 schedule from Port Elizabeth to Fremantle, then a short hop to Burswood."
@@ -17392,7 +17476,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "26 Dec 2026, 10:17am AWST",
+    "retrieved_perth": "27 Dec 2026, 10:12am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201315 Jan 2027."
   },
   "markers": {
