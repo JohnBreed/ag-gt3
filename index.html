@@ -180,6 +180,39 @@
       padding: 1px 9px;
       font-size: 0.85rem;
     }
+    .berth-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px 6px;
+    }
+    .berth-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+      margin-bottom: 6px;
+    }
+    .berth-head .berth-name {
+      font-size: 1.2rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 1px 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: #3a2f1a;
+      color: var(--predicted);
+      border: 1px solid #5a4826;
+    }
+    .badge.scheduled { background: #1c2c40; color: var(--track); border-color: #2d4666; }
+    .badge.confirmed, .badge.alongside, .badge.berthed { background: #1d3a2c; color: var(--ok); border-color: #2c5a42; }
+    .berth-panel .props { margin-bottom: 8px; }
+    .berth-panel .berth-source { color: var(--muted); font-size: 0.9rem; margin: 4px 0 10px; }
+    .berth-panel .berth-source .hint { color: var(--faint); }
     .map-toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -300,6 +333,7 @@
   <nav class="toc" aria-label="On this page">
     <a href="#production">From the production line</a>
     <a href="#status">Status</a>
+    <a href="#fremantle-berth">Fremantle berth</a>
     <a href="#map">Voyage map</a>
     <a href="#timeline">Port calls and timeline</a>
     <a href="#ship">The ship</a>
@@ -340,6 +374,26 @@
       <p class="aside">Shipping from Germany: 7 weeks. Still beats a Mustang leaving Cars & Coffee.</p>
       <table class="props" id="status-props"></table>
       <p class="caption">Remaining distance is an estimate along VesselFinder's predicted path to Gothenburg and Höegh's published voyage 129 schedule from Gothenburg to Fremantle, then a short hop to Burswood.</p>
+    </section>
+
+    <section id="fremantle-berth">
+      <h2>Fremantle berth</h2>
+      <div class="berth-panel">
+        <div class="berth-head">
+          <span class="berth-name" id="fb-berth">H Berth, Victoria Quay</span>
+          <span class="badge" id="fb-status">Planned</span>
+        </div>
+        <table class="props">
+          <tbody>
+            <tr><th>Planned arrival</th><td id="fb-arrival">13 Jan 2027, 1:00am AWST</td></tr>
+            <tr><th>Planned departure</th><td id="fb-departure">14 Jan 2027, 7:00am AWST</td></tr>
+            <tr><th>Agent</th><td id="fb-agent">Seaway Agencies</td></tr>
+            <tr><th>Last checked</th><td id="fb-checked">27 Dec 2026, 2:58pm AWST</td></tr>
+          </tbody>
+        </table>
+        <p class="berth-source">Source: <a id="fb-link" href="https://voyager.fremantleports.com.au/webx/" target="_blank" rel="noopener">Fremantle Ports – Expected Movements</a> <span class="hint" id="fb-hint">(Menu → Public → Expected Movements)</span></p>
+      </div>
+      <p class="caption" style="margin-top:10px">Höegh Tokyo's Fremantle call as listed by Fremantle Ports. The status moves from Planned to Scheduled and then Confirmed as the arrival gets closer, and the times can change.</p>
     </section>
 
     <section id="map">
@@ -386,7 +440,7 @@
             <tr><td>Santander</td><td>10 Dec 2026</td><td>Höegh published schedule, voyage 129. Same-day call.</td></tr>
             <tr><td>Port Elizabeth</td><td>26–28 Dec 2026</td><td>Höegh published schedule, voyage 129. Window spans both Höegh schedule systems, which differ by a day.</td></tr>
             <tr><td>Durban</td><td>29–30 Dec 2026</td><td>Höegh published schedule, voyage 129. Window spans both Höegh schedule systems, which differ by a day.</td></tr>
-            <tr><td>Fremantle ETA</td><td>13 Jan 2027</td><td>Cargo-record ETA. Höegh sailing-schedule window 12–16 Jan 2027. The car leaves the ship here.</td></tr>
+            <tr><td>Fremantle ETA</td><td>13 Jan 2027</td><td>Cargo-record ETA. Höegh sailing-schedule window 12–16 Jan 2027. The car leaves the ship here. <span id="fb-timeline">Fremantle Ports: H Berth, planned 13 Jan 1:00am.</span></td></tr>
             <tr><td>Sausageworx Garage, Burswood</td><td>After discharge</td><td>Final destination after the ship arrives at Fremantle.</td></tr>
           </tbody>
         </table>
@@ -512,6 +566,7 @@
       <h2>Sources</h2>
       <p><a href="https://www.vesselfinder.com/vessels/details/9285483">Höegh Tokyo on VesselFinder</a></p>
       <p><a href="https://www.hoeghautoliners.com/sailing-schedule">Höegh sailing schedule</a></p>
+      <p><a href="https://voyager.fremantleports.com.au/webx/" target="_blank" rel="noopener">Fremantle Ports – Expected Movements</a> <span class="muted">(Menu → Public → Expected Movements)</span></p>
       <p class="caption">Ship photograph by Andrew Priest, via <a href="https://www.vesselfinder.com/ship-photos/156660">VesselFinder ship photos</a>. Land outlines from Natural Earth 110m. Positions from VesselFinder AIS. Port rotation from Höegh's published sailing schedule for voyage 129.</p>
     </section>
   </main>
@@ -897,6 +952,40 @@
       tr.appendChild(th); tr.appendChild(td); table.appendChild(tr);
     }
 
+    function fillFremantleBerth() {
+      const fb = voyage.fremantle_berth;
+      const section = document.getElementById("fremantle-berth");
+      if (!fb) { if (section) section.hidden = true; return; }
+      if (section) section.hidden = false;
+      const set = function (id, value) {
+        const el = document.getElementById(id);
+        if (el && value) el.textContent = value;
+      };
+      set("fb-berth", fb.berth);
+      set("fb-arrival", fb.arrival_planned_awst);
+      set("fb-departure", fb.departure_planned_awst);
+      set("fb-checked", fb.last_checked_perth);
+      const agent = document.getElementById("fb-agent");
+      if (agent && fb.agent) agent.textContent = fb.agent;
+      const badge = document.getElementById("fb-status");
+      if (badge && fb.status) {
+        badge.textContent = fb.status;
+        badge.className = "badge " + String(fb.status).toLowerCase().replace(/[^a-z]+/g, "-");
+      }
+      const link = document.getElementById("fb-link");
+      if (link) {
+        if (fb.source_url && /^https:\/\//.test(fb.source_url)) link.href = fb.source_url;
+        if (fb.source_label) link.textContent = fb.source_label;
+      }
+      if (fb.source_hint) set("fb-hint", "(" + fb.source_hint + ")");
+      const tl = document.getElementById("fb-timeline");
+      if (tl && fb.berth && fb.arrival_planned_awst) {
+        const berthShort = String(fb.berth).split(",")[0];
+        const when = String(fb.arrival_planned_awst).replace(/ AWST$/, "").replace(", ", " ").replace(/ 2027 /, " ");
+        tl.textContent = "Fremantle Ports: " + berthShort + ", " + String(fb.status || "planned").toLowerCase() + " " + when + ".";
+      }
+    }
+
     function fillPage() {
       const cur = voyage.current, dist = voyage.distance, cargo = voyage.cargo, ship = voyage.ship, next = voyage.next_port;
       document.getElementById("updated").textContent = "Last updated " + (voyage.as_of_perth || cur.perth);
@@ -955,6 +1044,7 @@
         voyage = pair[0];
         coasts = pair[1];
         fillPage();
+        fillFremantleBerth();
         draw();
       }).catch(function (err) {
         wrap.innerHTML = '<p class="error">Could not load the voyage data. ' + err.message + "</p>";
