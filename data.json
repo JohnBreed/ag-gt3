@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T02:06:38Z",
-  "as_of_perth": "29 Dec 2026, 10:06am AWST",
+  "as_of_utc": "2026-12-29T08:27:41Z",
+  "as_of_perth": "29 Dec 2026, 4:27pm AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,20 +42,31 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-29T02:06:38Z",
-    "perth": "29 Dec 2026, 10:06am AWST",
-    "lat": -29.87659,
-    "lon": 31.125228,
-    "cog": 2.9,
-    "sog_kn": 1.7,
+    "ts_utc": "2026-12-29T08:27:41Z",
+    "perth": "29 Dec 2026, 4:27pm AWST",
+    "lat": -29.869327,
+    "lon": 31.036402,
+    "cog": 228.2,
+    "sog_kn": 0.0,
     "source": "vesselfinder_ml",
-    "status": "Slowly under way",
-    "area": "Off Durban, South Africa, slowly under way",
+    "status": "Moored",
+    "area": "Durban, South Africa, moored at berth",
     "destination_ais": "ZAPLZ > ZADUR",
     "destination_name": "Durban",
     "destination_locode": "ZADUR"
   },
   "next_port": {
+    "name": "Fremantle",
+    "locode": "AUFRE",
+    "lat": -32.05,
+    "lon": 115.75,
+    "eta_utc": "2027-01-13T00:00:00Z",
+    "eta_perth": "13 Jan 2027",
+    "confirmed": true,
+    "confirmation": "H\u00f6egh cargo-record ETA; H\u00f6egh sailing-schedule window 12\u201315 Jan 2027",
+    "eta_note": "About 4240 nm from Durban, roughly 11\u201312 days at sea. Expect patchy AIS coverage across the Indian Ocean. Fremantle Ports: H Berth, Victoria Quay, planned 13 Jan 2027, 1:00am AWST."
+  },
+  "previous_ais_destination": {
     "name": "Durban",
     "locode": "ZADUR",
     "lat": -29.869,
@@ -63,20 +74,9 @@
     "eta_utc": "2026-12-28T23:00:00Z",
     "eta_perth": "29 Dec 2026, 7:00am AWST",
     "confirmed": true,
-    "confirmation": "AIS destination on VesselFinder (click)",
-    "eta_note": "The AIS-broadcast ETA had passed by the latest fix. The ship is slowly under way off Durban; berthing at Durban is not confirmed."
-  },
-  "previous_ais_destination": {
-    "name": "Port Elizabeth",
-    "locode": "ZAPLZ",
-    "lat": -33.961,
-    "lon": 25.619,
-    "eta_utc": "2026-12-27T03:00:00Z",
-    "eta_perth": "27 Dec 2026, 11:00am AWST",
-    "confirmed": true,
-    "confirmation": "AIS destination on VesselFinder (vi2/click/dm3): ESSDR>ZAPLZ, next port Port Elizabeth",
-    "arrived": false,
-    "note": "AIS destination until the call at Port Elizabeth. The ship arrived on 27 Dec 2026 and was alongside by about 1:50pm AWST."
+    "confirmation": "AIS destination on VesselFinder (click): ZAPLZ > ZADUR",
+    "arrived": true,
+    "note": "AIS destination until the call at Durban. Moored at berth in Durban by 29 Dec 2026, about 4:24pm AWST (moored by AIS); VesselFinder records the Durban arrival at 29 Dec 2026, 2:34pm AWST."
   },
   "ports": [
     {
@@ -211,11 +211,11 @@
       "lat": -29.869,
       "lon": 31.025,
       "locode": "ZADUR",
-      "role": "next",
+      "role": "current",
       "eta": "2026-12-29",
       "etd": "2026-12-29",
-      "date_label": "29 Dec",
-      "detail": "H\u00f6egh published schedule, voyage 129, 29 Dec (arrival and departure; departure moved from 30 Dec). The ship is slowly under way off Durban; berthing at Durban is not confirmed. AIS destination, ETA 29 Dec 2026, 7:00am AWST, which had passed by the latest fix.",
+      "date_label": "Arrived 29 Dec",
+      "detail": "Moored at berth in Durban, confirmed by AIS at 29 Dec 2026, 4:27pm AWST (moored, 0.0 kn). VesselFinder records the Durban arrival at 29 Dec 2026, 2:34pm AWST. H\u00f6egh published schedule, voyage 129, 29 Dec (arrival and departure). Next is Fremantle.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 9,
@@ -19606,33 +19606,241 @@
         {
           "lat": -29.87659,
           "lon": 31.125228
+        },
+        {
+          "lat": -29.874825,
+          "lon": 31.125782
+        },
+        {
+          "lat": -29.872392,
+          "lon": 31.126523
+        },
+        {
+          "lat": -29.870297,
+          "lon": 31.12849
+        },
+        {
+          "lat": -29.868865,
+          "lon": 31.131523
+        },
+        {
+          "lat": -29.867495,
+          "lon": 31.134647
+        },
+        {
+          "lat": -29.866507,
+          "lon": 31.13784
+        },
+        {
+          "lat": -29.865335,
+          "lon": 31.140732
+        },
+        {
+          "lat": -29.863523,
+          "lon": 31.142248
+        },
+        {
+          "lat": -29.86096,
+          "lon": 31.143343
+        },
+        {
+          "lat": -29.858522,
+          "lon": 31.144483
+        },
+        {
+          "lat": -29.85585,
+          "lon": 31.145688
+        },
+        {
+          "lat": -29.853315,
+          "lon": 31.146737
+        },
+        {
+          "lat": -29.850737,
+          "lon": 31.147917
+        },
+        {
+          "lat": -29.848418,
+          "lon": 31.149042
+        },
+        {
+          "lat": -29.846018,
+          "lon": 31.14989
+        },
+        {
+          "lat": -29.843152,
+          "lon": 31.15095
+        },
+        {
+          "lat": -29.840245,
+          "lon": 31.15213
+        },
+        {
+          "lat": -29.837337,
+          "lon": 31.153212
+        },
+        {
+          "lat": -29.834577,
+          "lon": 31.154482
+        },
+        {
+          "lat": -29.831672,
+          "lon": 31.15566
+        },
+        {
+          "lat": -29.82892,
+          "lon": 31.156825
+        },
+        {
+          "lat": -29.826067,
+          "lon": 31.15707
+        },
+        {
+          "lat": -29.823268,
+          "lon": 31.155007
+        },
+        {
+          "lat": -29.820697,
+          "lon": 31.151068
+        },
+        {
+          "lat": -29.818658,
+          "lon": 31.145857
+        },
+        {
+          "lat": -29.818392,
+          "lon": 31.139865
+        },
+        {
+          "lat": -29.817885,
+          "lon": 31.133457
+        },
+        {
+          "lat": -29.814522,
+          "lon": 31.1265
+        },
+        {
+          "lat": -29.811718,
+          "lon": 31.11765
+        },
+        {
+          "lat": -29.810733,
+          "lon": 31.109672
+        },
+        {
+          "lat": -29.810312,
+          "lon": 31.102122
+        },
+        {
+          "lat": -29.810087,
+          "lon": 31.097495
+        },
+        {
+          "lat": -29.810805,
+          "lon": 31.095027
+        },
+        {
+          "lat": -29.811907,
+          "lon": 31.092758
+        },
+        {
+          "lat": -29.812427,
+          "lon": 31.091302
+        },
+        {
+          "lat": -29.812155,
+          "lon": 31.091573
+        },
+        {
+          "lat": -29.81396,
+          "lon": 31.093038
+        },
+        {
+          "lat": -29.815378,
+          "lon": 31.095088
+        },
+        {
+          "lat": -29.815472,
+          "lon": 31.096132
+        },
+        {
+          "lat": -29.814547,
+          "lon": 31.09655
+        },
+        {
+          "lat": -29.813543,
+          "lon": 31.098567
+        },
+        {
+          "lat": -29.81239,
+          "lon": 31.10087
+        },
+        {
+          "lat": -29.81314,
+          "lon": 31.10378
+        },
+        {
+          "lat": -29.820227,
+          "lon": 31.102217
+        },
+        {
+          "lat": -29.831175,
+          "lon": 31.08911
+        },
+        {
+          "lat": -29.846395,
+          "lon": 31.077835
+        },
+        {
+          "lat": -29.860623,
+          "lon": 31.065067
+        },
+        {
+          "lat": -29.872362,
+          "lon": 31.054448
+        },
+        {
+          "lat": -29.877672,
+          "lon": 31.044748
+        },
+        {
+          "lat": -29.875337,
+          "lon": 31.039403
+        },
+        {
+          "lat": -29.872892,
+          "lon": 31.037118
+        },
+        {
+          "lat": -29.871327,
+          "lon": 31.036835
+        },
+        {
+          "lat": -29.869887,
+          "lon": 31.036467
+        },
+        {
+          "lat": -29.869308,
+          "lon": 31.036405
+        },
+        {
+          "lat": -29.869327,
+          "lon": 31.036402
         }
       ],
-      "distance_nm": 8852.5
+      "distance_nm": 8866.5
     },
     "to_next_port": {
-      "label": "Estimated path to Durban (not confirmed)",
+      "label": "At Durban; next leg is Durban to Fremantle",
       "style": "dashed",
-      "source": "Estimate from the current position using the previous harbour-approach waypoints; no new VesselFinder prediction was returned. Path not confirmed.",
+      "source": "The ship is moored at Durban. The remaining route is H\u00f6egh's published voyage 129 schedule from Durban to Fremantle, then a short hop to Sausageworx Garage, Burswood.",
       "points": [
         {
-          "lat": -29.87659,
-          "lon": 31.125228
-        },
-        {
-          "lat": -29.8526,
-          "lon": 31.0637
-        },
-        {
-          "lat": -29.86424,
-          "lon": 31.05937
-        },
-        {
-          "lat": -29.869,
-          "lon": 31.025
+          "lat": -29.869327,
+          "lon": 31.036402
         }
       ],
-      "distance_nm": 6.1
+      "distance_nm": 0
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -19692,13 +19900,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 8852.5,
-    "remaining_nm": 4309.5,
-    "total_nm": 13162.0,
+    "travelled_nm": 8866.5,
+    "remaining_nm": 4303.4,
+    "total_nm": 13169.9,
     "progress_pct": 67.3,
     "days_to_fremantle": 15,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along an estimated path to Durban (not confirmed) and H\u00f6egh's published voyage 129 schedule from Durban to Fremantle, then a short hop to Sausageworx Garage, Burswood."
+    "remaining_note": "Remaining distance is an estimate along H\u00f6egh's published voyage 129 schedule from Durban to Fremantle, then a short hop to Sausageworx Garage, Burswood."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
