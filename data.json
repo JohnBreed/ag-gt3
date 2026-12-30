@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T08:27:41Z",
-  "as_of_perth": "29 Dec 2026, 4:27pm AWST",
+  "as_of_utc": "2026-12-30T02:08:55Z",
+  "as_of_perth": "30 Dec 2026, 10:08am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,18 +42,18 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-29T08:27:41Z",
-    "perth": "29 Dec 2026, 4:27pm AWST",
-    "lat": -29.869327,
-    "lon": 31.036402,
-    "cog": 228.2,
-    "sog_kn": 0.0,
+    "ts_utc": "2026-12-30T02:08:55Z",
+    "perth": "30 Dec 2026, 10:08am AWST",
+    "lat": -29.883395,
+    "lon": 31.331955,
+    "cog": 305.0,
+    "sog_kn": 1.3,
     "source": "vesselfinder_ml",
-    "status": "Moored",
-    "area": "Durban, South Africa, moored at berth",
-    "destination_ais": "ZAPLZ > ZADUR",
-    "destination_name": "Durban",
-    "destination_locode": "ZADUR"
+    "status": "Under way",
+    "area": "Indian Ocean, about 15 nm east of Durban, South Africa",
+    "destination_ais": "ZADUR>AUFRE",
+    "destination_name": "Fremantle",
+    "destination_locode": "AUFRE"
   },
   "next_port": {
     "name": "Fremantle",
@@ -63,8 +63,10 @@
     "eta_utc": "2027-01-13T00:00:00Z",
     "eta_perth": "13 Jan 2027",
     "confirmed": true,
-    "confirmation": "H\u00f6egh cargo-record ETA; H\u00f6egh sailing-schedule window 12\u201315 Jan 2027",
-    "eta_note": "About 4240 nm from Durban, roughly 11\u201312 days at sea. Expect patchy AIS coverage across the Indian Ocean. Fremantle Ports: H Berth, Victoria Quay, planned 13 Jan 2027, 1:00am AWST."
+    "confirmation": "AIS destination on VesselFinder: ZADUR>AUFRE; H\u00f6egh cargo-record ETA; H\u00f6egh sailing-schedule window 12\u201315 Jan 2027",
+    "eta_note": "AIS broadcasts a Fremantle ETA of 10 Jan 2027, 10:00pm AWST; this differs from H\u00f6egh's cargo ETA of 13 Jan 2027, retained as the map label. Expect patchy AIS coverage across the Indian Ocean. Fremantle Ports: H Berth, Victoria Quay, planned 13 Jan 2027, 1:00am AWST.",
+    "ais_eta_utc": "2027-01-10T14:00:00Z",
+    "ais_eta_perth": "10 Jan 2027, 10:00pm AWST"
   },
   "previous_ais_destination": {
     "name": "Durban",
@@ -211,11 +213,11 @@
       "lat": -29.869,
       "lon": 31.025,
       "locode": "ZADUR",
-      "role": "current",
+      "role": "prior_ship_call",
       "eta": "2026-12-29",
       "etd": "2026-12-29",
-      "date_label": "Arrived 29 Dec",
-      "detail": "Moored at berth in Durban, confirmed by AIS at 29 Dec 2026, 4:27pm AWST (moored, 0.0 kn). VesselFinder records the Durban arrival at 29 Dec 2026, 2:34pm AWST. H\u00f6egh published schedule, voyage 129, 29 Dec (arrival and departure). Next is Fremantle.",
+      "date_label": "Sailed 30 Dec",
+      "detail": "Arrived 29 Dec 2026, 2:34pm AWST (VesselFinder). Sailed 30 Dec 2026, 6:36am AWST. H\u00f6egh published schedule, voyage 129, 29 Dec (arrival and departure). Next is Fremantle.",
       "source": "H\u00f6egh sailing schedule, voyage 129",
       "label_anchor": "start",
       "label_dx": 9,
@@ -19826,21 +19828,226 @@
         {
           "lat": -29.869327,
           "lon": 31.036402
+        },
+        {
+          "lat": -29.870587,
+          "lon": 31.036872
+        },
+        {
+          "lat": -29.872897,
+          "lon": 31.038428
+        },
+        {
+          "lat": -29.874813,
+          "lon": 31.038572
+        },
+        {
+          "lat": -29.877203,
+          "lon": 31.042248
+        },
+        {
+          "lat": -29.87722,
+          "lon": 31.049557
+        },
+        {
+          "lat": -29.872237,
+          "lon": 31.054678
+        },
+        {
+          "lat": -29.866322,
+          "lon": 31.059777
+        },
+        {
+          "lat": -29.857118,
+          "lon": 31.070422
+        },
+        {
+          "lat": -29.854675,
+          "lon": 31.089062
+        },
+        {
+          "lat": -29.855235,
+          "lon": 31.111013
+        },
+        {
+          "lat": -29.85558,
+          "lon": 31.13457
+        },
+        {
+          "lat": -29.856657,
+          "lon": 31.156513
+        },
+        {
+          "lat": -29.856347,
+          "lon": 31.1805
+        },
+        {
+          "lat": -29.860133,
+          "lon": 31.203952
+        },
+        {
+          "lat": -29.864795,
+          "lon": 31.226848
+        },
+        {
+          "lat": -29.869533,
+          "lon": 31.249393
+        },
+        {
+          "lat": -29.874088,
+          "lon": 31.273235
+        },
+        {
+          "lat": -29.876227,
+          "lon": 31.293317
+        },
+        {
+          "lat": -29.877977,
+          "lon": 31.311895
+        },
+        {
+          "lat": -29.879493,
+          "lon": 31.326413
+        },
+        {
+          "lat": -29.881085,
+          "lon": 31.341847
+        },
+        {
+          "lat": -29.88256,
+          "lon": 31.355528
+        },
+        {
+          "lat": -29.884682,
+          "lon": 31.366407
+        },
+        {
+          "lat": -29.88809,
+          "lon": 31.37217
+        },
+        {
+          "lat": -29.891318,
+          "lon": 31.373468
+        },
+        {
+          "lat": -29.89406,
+          "lon": 31.37319
+        },
+        {
+          "lat": -29.895922,
+          "lon": 31.372493
+        },
+        {
+          "lat": -29.897322,
+          "lon": 31.371272
+        },
+        {
+          "lat": -29.897985,
+          "lon": 31.370197
+        },
+        {
+          "lat": -29.898417,
+          "lon": 31.369183
+        },
+        {
+          "lat": -29.898668,
+          "lon": 31.36794
+        },
+        {
+          "lat": -29.89871,
+          "lon": 31.366503
+        },
+        {
+          "lat": -29.898382,
+          "lon": 31.364662
+        },
+        {
+          "lat": -29.897863,
+          "lon": 31.362742
+        },
+        {
+          "lat": -29.897107,
+          "lon": 31.360372
+        },
+        {
+          "lat": -29.89647,
+          "lon": 31.357892
+        },
+        {
+          "lat": -29.895773,
+          "lon": 31.355473
+        },
+        {
+          "lat": -29.894825,
+          "lon": 31.353113
+        },
+        {
+          "lat": -29.893858,
+          "lon": 31.350928
+        },
+        {
+          "lat": -29.893008,
+          "lon": 31.348735
+        },
+        {
+          "lat": -29.892182,
+          "lon": 31.34676
+        },
+        {
+          "lat": -29.891328,
+          "lon": 31.344925
+        },
+        {
+          "lat": -29.890345,
+          "lon": 31.34316
+        },
+        {
+          "lat": -29.889445,
+          "lon": 31.341327
+        },
+        {
+          "lat": -29.888468,
+          "lon": 31.339617
+        },
+        {
+          "lat": -29.887395,
+          "lon": 31.337935
+        },
+        {
+          "lat": -29.886395,
+          "lon": 31.33636
+        },
+        {
+          "lat": -29.885398,
+          "lon": 31.334845
+        },
+        {
+          "lat": -29.88422,
+          "lon": 31.333255
+        },
+        {
+          "lat": -29.883395,
+          "lon": 31.331955
         }
       ],
-      "distance_nm": 8866.5
+      "distance_nm": 8887.9
     },
     "to_next_port": {
-      "label": "At Durban; next leg is Durban to Fremantle",
+      "label": "Estimated connection to the route to Fremantle (not confirmed)",
       "style": "dashed",
-      "source": "The ship is moored at Durban. The remaining route is H\u00f6egh's published voyage 129 schedule from Durban to Fremantle, then a short hop to Sausageworx Garage, Burswood.",
+      "source": "No VesselFinder predicted path was returned. Estimated connection from the current position to the existing H\u00f6egh voyage 129 sea-lane to Fremantle; not confirmed.",
       "points": [
         {
-          "lat": -29.869327,
-          "lon": 31.036402
+          "lat": -29.883395,
+          "lon": 31.331955
+        },
+        {
+          "lat": -31.0,
+          "lon": 33.0
         }
       ],
-      "distance_nm": 0
+      "distance_nm": 109.3,
+      "confirmed": false
     },
     "onward_to_fremantle": {
       "label": "H\u00f6egh published schedule (voyage 129), ending at Sausageworx Garage, Burswood",
@@ -19900,13 +20107,13 @@
     }
   },
   "distance": {
-    "travelled_nm": 8866.5,
-    "remaining_nm": 4303.4,
-    "total_nm": 13169.9,
-    "progress_pct": 67.3,
-    "days_to_fremantle": 15,
+    "travelled_nm": 8887.9,
+    "remaining_nm": 4289.9,
+    "total_nm": 13177.8,
+    "progress_pct": 67.4,
+    "days_to_fremantle": 14,
     "remaining_is_estimate": true,
-    "remaining_note": "Remaining distance is an estimate along H\u00f6egh's published voyage 129 schedule from Durban to Fremantle, then a short hop to Sausageworx Garage, Burswood."
+    "remaining_note": "Remaining distance is an estimate along a connection from the current position (not confirmed) and the remaining H\u00f6egh published voyage 129 route to Fremantle, then a short hop to Sausageworx Garage, Burswood."
   },
   "route_ports_beyond_gothenburg_confirmed": true,
   "schedule": {
@@ -19914,7 +20121,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "29 Dec 2026, 10:06am AWST",
+    "retrieved_perth": "30 Dec 2026, 10:08am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201315 Jan 2027."
   },
   "fremantle_berth": {
@@ -19924,7 +20131,7 @@
     "departure_planned_awst": "14 Jan 2027, 7:00am AWST",
     "agent": "Seaway Agencies",
     "last_port": "Durban",
-    "last_checked_perth": "29 Dec 2026, 10:07am AWST",
+    "last_checked_perth": "30 Dec 2026, 10:09am AWST",
     "source_label": "Fremantle Ports \u2013 Expected Movements",
     "source_url": "https://voyager.fremantleports.com.au/webx/",
     "source_hint": "Menu \u2192 Public \u2192 Expected Movements"
