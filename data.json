@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-30T02:08:55Z",
-  "as_of_perth": "30 Dec 2026, 10:08am AWST",
+  "as_of_utc": "2026-12-30T16:27:38Z",
+  "as_of_perth": "31 Dec 2026, 12:27am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2026-12-30T02:08:55Z",
-    "perth": "30 Dec 2026, 10:08am AWST",
-    "lat": -29.883395,
-    "lon": 31.331955,
-    "cog": 305.0,
-    "sog_kn": 1.3,
+    "ts_utc": "2026-12-30T16:27:38Z",
+    "perth": "31 Dec 2026, 12:27am AWST",
+    "lat": -29.812053,
+    "lon": 31.570192,
+    "cog": 131.7,
+    "sog_kn": 17.7,
     "source": "vesselfinder_ml",
     "status": "Under way",
-    "area": "Indian Ocean, about 15 nm east of Durban, South Africa",
+    "area": "Indian Ocean, about 29 nm east of Durban, South Africa",
     "destination_ais": "ZADUR>AUFRE",
     "destination_name": "Fremantle",
     "destination_locode": "AUFRE"
@@ -64,9 +64,9 @@
     "eta_perth": "13 Jan 2027",
     "confirmed": true,
     "confirmation": "AIS destination on VesselFinder: ZADUR>AUFRE; H\u00f6egh cargo-record ETA; H\u00f6egh sailing-schedule window 12\u201315 Jan 2027",
-    "eta_note": "AIS broadcasts a Fremantle ETA of 10 Jan 2027, 10:00pm AWST; this differs from H\u00f6egh's cargo ETA of 13 Jan 2027, retained as the map label. Expect patchy AIS coverage across the Indian Ocean. Fremantle Ports: H Berth, Victoria Quay, planned 13 Jan 2027, 1:00am AWST.",
-    "ais_eta_utc": "2027-01-10T14:00:00Z",
-    "ais_eta_perth": "10 Jan 2027, 10:00pm AWST"
+    "eta_note": "AIS broadcasts a Fremantle ETA of 11 Jan 2027, 4:00am AWST; this differs from H\u00f6egh's cargo ETA of 13 Jan 2027, retained as the map label. Expect patchy AIS coverage across the Indian Ocean. Fremantle Ports: H Berth, Victoria Quay, planned 13 Jan 2027, 1:00am AWST.",
+    "ais_eta_utc": "2027-01-10T20:00:00Z",
+    "ais_eta_perth": "11 Jan 2027, 4:00am AWST"
   },
   "previous_ais_destination": {
     "name": "Durban",
@@ -20028,25 +20028,717 @@
         {
           "lat": -29.883395,
           "lon": 31.331955
+        },
+        {
+          "lat": -29.883093,
+          "lon": 31.331472
+        },
+        {
+          "lat": -29.882033,
+          "lon": 31.32973
+        },
+        {
+          "lat": -29.880867,
+          "lon": 31.328017
+        },
+        {
+          "lat": -29.87978,
+          "lon": 31.326452
+        },
+        {
+          "lat": -29.878635,
+          "lon": 31.324865
+        },
+        {
+          "lat": -29.87785,
+          "lon": 31.323867
+        },
+        {
+          "lat": -29.88085,
+          "lon": 31.326345
+        },
+        {
+          "lat": -29.8843,
+          "lon": 31.331468
+        },
+        {
+          "lat": -29.888578,
+          "lon": 31.338237
+        },
+        {
+          "lat": -29.893385,
+          "lon": 31.345897
+        },
+        {
+          "lat": -29.898618,
+          "lon": 31.35357
+        },
+        {
+          "lat": -29.904083,
+          "lon": 31.361303
+        },
+        {
+          "lat": -29.90911,
+          "lon": 31.369458
+        },
+        {
+          "lat": -29.91403,
+          "lon": 31.377717
+        },
+        {
+          "lat": -29.918852,
+          "lon": 31.386757
+        },
+        {
+          "lat": -29.922845,
+          "lon": 31.394237
+        },
+        {
+          "lat": -29.926922,
+          "lon": 31.399673
+        },
+        {
+          "lat": -29.931087,
+          "lon": 31.40073
+        },
+        {
+          "lat": -29.934512,
+          "lon": 31.399692
+        },
+        {
+          "lat": -29.937268,
+          "lon": 31.398218
+        },
+        {
+          "lat": -29.939525,
+          "lon": 31.397007
+        },
+        {
+          "lat": -29.941613,
+          "lon": 31.395708
+        },
+        {
+          "lat": -29.943327,
+          "lon": 31.394635
+        },
+        {
+          "lat": -29.945105,
+          "lon": 31.393242
+        },
+        {
+          "lat": -29.946258,
+          "lon": 31.39195
+        },
+        {
+          "lat": -29.947235,
+          "lon": 31.390577
+        },
+        {
+          "lat": -29.947978,
+          "lon": 31.389117
+        },
+        {
+          "lat": -29.948527,
+          "lon": 31.38759
+        },
+        {
+          "lat": -29.948958,
+          "lon": 31.385942
+        },
+        {
+          "lat": -29.949252,
+          "lon": 31.384048
+        },
+        {
+          "lat": -29.949423,
+          "lon": 31.382127
+        },
+        {
+          "lat": -29.949443,
+          "lon": 31.379995
+        },
+        {
+          "lat": -29.949342,
+          "lon": 31.377663
+        },
+        {
+          "lat": -29.949228,
+          "lon": 31.374932
+        },
+        {
+          "lat": -29.949082,
+          "lon": 31.37231
+        },
+        {
+          "lat": -29.94896,
+          "lon": 31.369735
+        },
+        {
+          "lat": -29.948867,
+          "lon": 31.367225
+        },
+        {
+          "lat": -29.948745,
+          "lon": 31.364313
+        },
+        {
+          "lat": -29.94872,
+          "lon": 31.361598
+        },
+        {
+          "lat": -29.948703,
+          "lon": 31.358428
+        },
+        {
+          "lat": -29.948555,
+          "lon": 31.355703
+        },
+        {
+          "lat": -29.94843,
+          "lon": 31.352848
+        },
+        {
+          "lat": -29.948315,
+          "lon": 31.349852
+        },
+        {
+          "lat": -29.948155,
+          "lon": 31.34703
+        },
+        {
+          "lat": -29.947937,
+          "lon": 31.344045
+        },
+        {
+          "lat": -29.947663,
+          "lon": 31.341172
+        },
+        {
+          "lat": -29.947348,
+          "lon": 31.337897
+        },
+        {
+          "lat": -29.947092,
+          "lon": 31.335172
+        },
+        {
+          "lat": -29.946803,
+          "lon": 31.332288
+        },
+        {
+          "lat": -29.946517,
+          "lon": 31.329217
+        },
+        {
+          "lat": -29.946317,
+          "lon": 31.326172
+        },
+        {
+          "lat": -29.946162,
+          "lon": 31.322973
+        },
+        {
+          "lat": -29.94594,
+          "lon": 31.320027
+        },
+        {
+          "lat": -29.945733,
+          "lon": 31.316773
+        },
+        {
+          "lat": -29.945507,
+          "lon": 31.313712
+        },
+        {
+          "lat": -29.945198,
+          "lon": 31.31064
+        },
+        {
+          "lat": -29.944912,
+          "lon": 31.307717
+        },
+        {
+          "lat": -29.944638,
+          "lon": 31.304828
+        },
+        {
+          "lat": -29.944345,
+          "lon": 31.301713
+        },
+        {
+          "lat": -29.945385,
+          "lon": 31.301
+        },
+        {
+          "lat": -29.942957,
+          "lon": 31.30464
+        },
+        {
+          "lat": -29.935172,
+          "lon": 31.309205
+        },
+        {
+          "lat": -29.925633,
+          "lon": 31.315808
+        },
+        {
+          "lat": -29.91453,
+          "lon": 31.323628
+        },
+        {
+          "lat": -29.904558,
+          "lon": 31.330575
+        },
+        {
+          "lat": -29.893233,
+          "lon": 31.338215
+        },
+        {
+          "lat": -29.882607,
+          "lon": 31.345305
+        },
+        {
+          "lat": -29.87218,
+          "lon": 31.352182
+        },
+        {
+          "lat": -29.86116,
+          "lon": 31.359197
+        },
+        {
+          "lat": -29.849682,
+          "lon": 31.366402
+        },
+        {
+          "lat": -29.838877,
+          "lon": 31.373172
+        },
+        {
+          "lat": -29.827167,
+          "lon": 31.379605
+        },
+        {
+          "lat": -29.81625,
+          "lon": 31.386153
+        },
+        {
+          "lat": -29.804325,
+          "lon": 31.393385
+        },
+        {
+          "lat": -29.79341,
+          "lon": 31.400425
+        },
+        {
+          "lat": -29.782507,
+          "lon": 31.407837
+        },
+        {
+          "lat": -29.77439,
+          "lon": 31.413308
+        },
+        {
+          "lat": -29.773125,
+          "lon": 31.417992
+        },
+        {
+          "lat": -29.77525,
+          "lon": 31.419293
+        },
+        {
+          "lat": -29.777505,
+          "lon": 31.420182
+        },
+        {
+          "lat": -29.779797,
+          "lon": 31.420142
+        },
+        {
+          "lat": -29.781782,
+          "lon": 31.419502
+        },
+        {
+          "lat": -29.78323,
+          "lon": 31.418625
+        },
+        {
+          "lat": -29.784685,
+          "lon": 31.417957
+        },
+        {
+          "lat": -29.785512,
+          "lon": 31.41889
+        },
+        {
+          "lat": -29.784137,
+          "lon": 31.4176
+        },
+        {
+          "lat": -29.782685,
+          "lon": 31.415468
+        },
+        {
+          "lat": -29.781868,
+          "lon": 31.412915
+        },
+        {
+          "lat": -29.78174,
+          "lon": 31.410432
+        },
+        {
+          "lat": -29.781818,
+          "lon": 31.408532
+        },
+        {
+          "lat": -29.781767,
+          "lon": 31.406547
+        },
+        {
+          "lat": -29.781607,
+          "lon": 31.40465
+        },
+        {
+          "lat": -29.781405,
+          "lon": 31.40243
+        },
+        {
+          "lat": -29.781182,
+          "lon": 31.400137
+        },
+        {
+          "lat": -29.780995,
+          "lon": 31.398002
+        },
+        {
+          "lat": -29.780737,
+          "lon": 31.395222
+        },
+        {
+          "lat": -29.780472,
+          "lon": 31.392225
+        },
+        {
+          "lat": -29.780412,
+          "lon": 31.38915
+        },
+        {
+          "lat": -29.780435,
+          "lon": 31.3862
+        },
+        {
+          "lat": -29.78035,
+          "lon": 31.383033
+        },
+        {
+          "lat": -29.78027,
+          "lon": 31.380287
+        },
+        {
+          "lat": -29.780188,
+          "lon": 31.377197
+        },
+        {
+          "lat": -29.780145,
+          "lon": 31.374232
+        },
+        {
+          "lat": -29.780035,
+          "lon": 31.371283
+        },
+        {
+          "lat": -29.779883,
+          "lon": 31.368385
+        },
+        {
+          "lat": -29.779712,
+          "lon": 31.365578
+        },
+        {
+          "lat": -29.77964,
+          "lon": 31.363
+        },
+        {
+          "lat": -29.779533,
+          "lon": 31.360303
+        },
+        {
+          "lat": -29.779408,
+          "lon": 31.358045
+        },
+        {
+          "lat": -29.779157,
+          "lon": 31.355687
+        },
+        {
+          "lat": -29.778862,
+          "lon": 31.353455
+        },
+        {
+          "lat": -29.778575,
+          "lon": 31.351275
+        },
+        {
+          "lat": -29.77824,
+          "lon": 31.349235
+        },
+        {
+          "lat": -29.777858,
+          "lon": 31.347337
+        },
+        {
+          "lat": -29.777305,
+          "lon": 31.3454
+        },
+        {
+          "lat": -29.776807,
+          "lon": 31.34387
+        },
+        {
+          "lat": -29.776282,
+          "lon": 31.342332
+        },
+        {
+          "lat": -29.77581,
+          "lon": 31.340982
+        },
+        {
+          "lat": -29.775282,
+          "lon": 31.339615
+        },
+        {
+          "lat": -29.774788,
+          "lon": 31.338267
+        },
+        {
+          "lat": -29.774253,
+          "lon": 31.336948
+        },
+        {
+          "lat": -29.773688,
+          "lon": 31.33556
+        },
+        {
+          "lat": -29.7731,
+          "lon": 31.334135
+        },
+        {
+          "lat": -29.772492,
+          "lon": 31.332695
+        },
+        {
+          "lat": -29.772008,
+          "lon": 31.331568
+        },
+        {
+          "lat": -29.771448,
+          "lon": 31.330425
+        },
+        {
+          "lat": -29.770915,
+          "lon": 31.329415
+        },
+        {
+          "lat": -29.770392,
+          "lon": 31.32845
+        },
+        {
+          "lat": -29.769778,
+          "lon": 31.327523
+        },
+        {
+          "lat": -29.769135,
+          "lon": 31.326592
+        },
+        {
+          "lat": -29.76847,
+          "lon": 31.325548
+        },
+        {
+          "lat": -29.767832,
+          "lon": 31.324617
+        },
+        {
+          "lat": -29.768485,
+          "lon": 31.324053
+        },
+        {
+          "lat": -29.774117,
+          "lon": 31.329588
+        },
+        {
+          "lat": -29.774462,
+          "lon": 31.343487
+        },
+        {
+          "lat": -29.760402,
+          "lon": 31.354747
+        },
+        {
+          "lat": -29.746022,
+          "lon": 31.368902
+        },
+        {
+          "lat": -29.737657,
+          "lon": 31.37921
+        },
+        {
+          "lat": -29.732315,
+          "lon": 31.385613
+        },
+        {
+          "lat": -29.728982,
+          "lon": 31.389475
+        },
+        {
+          "lat": -29.725637,
+          "lon": 31.391352
+        },
+        {
+          "lat": -29.722848,
+          "lon": 31.391912
+        },
+        {
+          "lat": -29.720568,
+          "lon": 31.39225
+        },
+        {
+          "lat": -29.718533,
+          "lon": 31.392903
+        },
+        {
+          "lat": -29.716893,
+          "lon": 31.393713
+        },
+        {
+          "lat": -29.715565,
+          "lon": 31.39441
+        },
+        {
+          "lat": -29.714387,
+          "lon": 31.394865
+        },
+        {
+          "lat": -29.713335,
+          "lon": 31.395242
+        },
+        {
+          "lat": -29.712382,
+          "lon": 31.39567
+        },
+        {
+          "lat": -29.711317,
+          "lon": 31.396203
+        },
+        {
+          "lat": -29.710348,
+          "lon": 31.39679
+        },
+        {
+          "lat": -29.709373,
+          "lon": 31.397452
+        },
+        {
+          "lat": -29.708473,
+          "lon": 31.398122
+        },
+        {
+          "lat": -29.707652,
+          "lon": 31.39855
+        },
+        {
+          "lat": -29.706845,
+          "lon": 31.399108
+        },
+        {
+          "lat": -29.706158,
+          "lon": 31.399812
+        },
+        {
+          "lat": -29.705512,
+          "lon": 31.400285
+        },
+        {
+          "lat": -29.704952,
+          "lon": 31.400528
+        },
+        {
+          "lat": -29.704413,
+          "lon": 31.400705
+        },
+        {
+          "lat": -29.70387,
+          "lon": 31.400802
+        },
+        {
+          "lat": -29.703245,
+          "lon": 31.400737
+        },
+        {
+          "lat": -29.702705,
+          "lon": 31.400673
+        },
+        {
+          "lat": -29.702218,
+          "lon": 31.400718
+        },
+        {
+          "lat": -29.700155,
+          "lon": 31.403727
+        },
+        {
+          "lat": -29.70398,
+          "lon": 31.412245
+        },
+        {
+          "lat": -29.714465,
+          "lon": 31.428817
+        },
+        {
+          "lat": -29.727573,
+          "lon": 31.449303
+        },
+        {
+          "lat": -29.741642,
+          "lon": 31.470767
+        },
+        {
+          "lat": -29.75642,
+          "lon": 31.492688
+        },
+        {
+          "lat": -29.772458,
+          "lon": 31.516218
+        },
+        {
+          "lat": -29.788325,
+          "lon": 31.538777
+        },
+        {
+          "lat": -29.80423,
+          "lon": 31.560033
+        },
+        {
+          "lat": -29.812053,
+          "lon": 31.570192
         }
       ],
-      "distance_nm": 8887.9
+      "distance_nm": 8935.4
     },
     "to_next_port": {
       "label": "Estimated connection to the route to Fremantle (not confirmed)",
       "style": "dashed",
-      "source": "No VesselFinder predicted path was returned. Estimated connection from the current position to the existing H\u00f6egh voyage 129 sea-lane to Fremantle; not confirmed.",
+      "source": "Estimated connection from the latest AIS position to the existing H\u00f6egh voyage 129 sea-lane to Fremantle; not confirmed. VesselFinder also returned a three-point predicted path directly to Fremantle, which is not confirmed.",
       "points": [
         {
-          "lat": -29.883395,
-          "lon": 31.331955
+          "lat": -29.812053,
+          "lon": 31.570192
         },
         {
           "lat": -31.0,
           "lon": 33.0
         }
       ],
-      "distance_nm": 109.3,
+      "distance_nm": 102.8,
       "confirmed": false
     },
     "onward_to_fremantle": {
@@ -20107,11 +20799,11 @@
     }
   },
   "distance": {
-    "travelled_nm": 8887.9,
-    "remaining_nm": 4289.9,
-    "total_nm": 13177.8,
-    "progress_pct": 67.4,
-    "days_to_fremantle": 14,
+    "travelled_nm": 8935.4,
+    "remaining_nm": 4283.4,
+    "total_nm": 13218.8,
+    "progress_pct": 67.6,
+    "days_to_fremantle": 13,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along a connection from the current position (not confirmed) and the remaining H\u00f6egh published voyage 129 route to Fremantle, then a short hop to Sausageworx Garage, Burswood."
   },
@@ -20121,7 +20813,7 @@
     "source_page": "https://www.hoeghautoliners.com/sailing-schedule",
     "api": "https://www.hoeghautoliners.com/api/vessel?vesselCode=TOKY",
     "api_params_note": "Parameter names are inverted: arrivalDate is the window start, departureDate is the window end. Dates are required or the API 502s or returns []. A working window is arrivalDate=2026-10-01&departureDate=2027-06-01. Filter results on voyage_NO 129.",
-    "retrieved_perth": "30 Dec 2026, 10:08am AWST",
+    "retrieved_perth": "31 Dec 2026, 10:12am AWST",
     "fremantle_display": "Show the cargo-record ETA of 13 Jan 2027 on the map; H\u00f6egh schedule window is 12\u201315 Jan 2027."
   },
   "fremantle_berth": {
@@ -20131,7 +20823,7 @@
     "departure_planned_awst": "14 Jan 2027, 7:00am AWST",
     "agent": "Seaway Agencies",
     "last_port": "Durban",
-    "last_checked_perth": "30 Dec 2026, 10:09am AWST",
+    "last_checked_perth": "31 Dec 2026, 10:10am AWST",
     "source_label": "Fremantle Ports \u2013 Expected Movements",
     "source_url": "https://voyager.fremantleports.com.au/webx/",
     "source_hint": "Menu \u2192 Public \u2192 Expected Movements"
