@@ -389,7 +389,7 @@
 <body>
   <header class="site">
     <h1>AG GT3 Delivery</h1>
-    <p class="lede">Höegh Tokyo sailed from Durban, South Africa, on 30 Dec 2026 with the Porsche 911 GT3 on board. Next is Fremantle, where the car is due on 13 Jan 2027, and on to Sausageworx Garage, Burswood.</p>
+    <p class="lede">Höegh Tokyo sailed from Durban, South Africa, on 30 Dec 2026 with the Porsche 911 GT3 on board. At the latest AIS fix, on 31 Dec 2026 at 9:12pm AWST, she was crossing the Indian Ocean about 376 nautical miles east of Durban at 16.5 knots. Next is Fremantle, where the car is due on 13 Jan 2027, and on to Sausageworx Garage, Burswood.</p>
     <p class="updated" id="updated">Last updated —</p>
   </header>
 
@@ -431,13 +431,13 @@
     </section>
 
     <div class="callout">
-      <strong>Höegh Tokyo has sailed from Durban for Fremantle.</strong>
-      The latest AIS fix, at 10:08am AWST on 30 Dec 2026, shows her under way about 15 nautical miles east of Durban, moving slowly at 1.3 knots. VesselFinder records her departure from Durban at 6:36am AWST on 30 Dec. Her AIS gives Fremantle as the next port with an ETA of 10 Jan 2027, 10:00pm AWST; Höegh's cargo ETA remains 13 Jan 2027. AIS coverage across the Indian Ocean can be patchy.
+      <strong>Höegh Tokyo is crossing the Indian Ocean for Fremantle.</strong>
+      The latest AIS fix, at 9:12pm AWST on 31 Dec 2026, shows her under way across the Indian Ocean about 376 nautical miles east of Durban, heading east at 16.5 knots. VesselFinder records her departure from Durban at 6:36am AWST on 30 Dec. Her AIS gives Fremantle as the next port with an ETA of 11 Jan 2027, 4:00am AWST; Höegh's cargo ETA remains 13 Jan 2027. AIS coverage across the Indian Ocean can be patchy.
     </div>
 
     <section id="status">
       <h2>Status</h2>
-      <p>Höegh Tokyo sailed from Durban, South Africa, at 6:36am AWST on 30 Dec 2026 with the GT3 on board. She arrived in Durban on 29 Dec 2026. She is now bound for Fremantle, where the car's cargo ETA is 13 Jan 2027, inside Höegh's 12–15 Jan window. After discharge, the car goes to Sausageworx Garage, Burswood.</p>
+      <p>Höegh Tokyo sailed from Durban, South Africa, at 6:36am AWST on 30 Dec 2026 with the GT3 on board. She arrived in Durban on 29 Dec 2026. At 9:12pm AWST on 31 Dec 2026, she was crossing the Indian Ocean about 376 nautical miles east of Durban at 16.5 knots. Her AIS ETA for Fremantle is 11 Jan 2027, 4:00am AWST. The car's cargo ETA is 13 Jan 2027, inside Höegh's 12–15 Jan window. After discharge, the car goes to Sausageworx Garage, Burswood.</p>
       <div class="metrics" id="metrics"></div>
       <p class="aside">Shipping from Germany: 7 weeks. Still beats a Mustang leaving Cars & Coffee.</p>
       <table class="props" id="status-props"></table>
@@ -512,7 +512,7 @@
             <tr><td>Sailed Port Elizabeth</td><td>28 Dec 2026, 1:07am</td><td>AIS departure. Next port Durban.</td></tr>
             <tr><td>Arrived Durban</td><td>29 Dec 2026</td><td>Moored at berth by 4:24pm AWST (AIS: moored, 0.0 kn). VesselFinder records the Durban arrival at 2:34pm AWST. Höegh published schedule, voyage 129: arrival and departure 29 Dec.</td></tr>
             <tr><td>Sailed Durban</td><td>30 Dec 2026, 6:36am</td><td>AIS departure. Next port Fremantle.</td></tr>
-            <tr><td>Latest AIS</td><td id="ais-when">30 Dec 2026, 10:08am AWST</td><td id="ais-note">29.883°S, 31.332°E, 1.3 kn, under way, Indian Ocean, about 15 nm east of Durban, South Africa.</td></tr>
+            <tr><td>Latest AIS</td><td id="ais-when">31 Dec 2026, 9:12pm AWST</td><td id="ais-note">30.994°S, 38.165°E, 16.5 kn, under way, Indian Ocean, about 376 nm east of Durban, South Africa.</td></tr>
             <tr><td>Fremantle ETA</td><td>13 Jan 2027</td><td>Cargo-record ETA. Höegh sailing-schedule window 12–15 Jan 2027. The car leaves the ship here. <span id="fb-timeline">Fremantle Ports: H Berth, planned 13 Jan 1:00am.</span></td></tr>
             <tr><td>Sausageworx Garage, Burswood</td><td>After discharge</td><td>Final destination after the ship arrives at Fremantle.</td></tr>
           </tbody>
@@ -1109,7 +1109,7 @@
       const cur = voyage.current, dist = voyage.distance, cargo = voyage.cargo, ship = voyage.ship, next = voyage.next_port;
       document.getElementById("updated").textContent = "Last updated " + (voyage.as_of_perth || cur.perth);
       document.getElementById("ais-when").textContent = cur.perth;
-      document.getElementById("ais-note").textContent = fmtCoord(cur.lat, cur.lon) + ", " + cur.sog_kn + " kn, " + (cur.status ? cur.status.toLowerCase() : "under way") + (/moored at berth/i.test(cur.area || "") ? " at Durban." : ".");
+      document.getElementById("ais-note").textContent = fmtCoord(cur.lat, cur.lon) + ", " + cur.sog_kn + " kn, " + (cur.status ? cur.status.toLowerCase() : "under way") + (cur.area ? ", " + cur.area + "." : ".");
 
       const metrics = document.getElementById("metrics");
       metrics.innerHTML = "";
