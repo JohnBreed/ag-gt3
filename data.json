@@ -21789,125 +21789,125 @@
     "source_hint": "Menu \u2192 Public \u2192 Expected Movements"
   },
   "estimate": {
-    "lat": -33.85068,
-    "lon": 50.70972,
-    "as_of_utc": "2027-01-02T03:09:06Z",
-    "as_of_perth": "2 Jan 2027, 11:09am AWST",
+    "lat": -33.94514,
+    "lon": 51.07414,
+    "as_of_utc": "2027-01-02T04:16:15Z",
+    "as_of_perth": "2 Jan 2027, 12:16pm AWST",
     "based_on_fix_utc": "2027-01-01T12:37:10Z",
     "based_on_fix_perth": "1 Jan 2027, 8:37pm AWST",
     "based_on_fix_lat": -32.52921,
     "based_on_fix_lon": 46.05273,
     "speed_kn": 17.0,
-    "hours_since_fix": 14.53,
-    "distance_from_fix_nm": 247.0,
-    "distance_from_durban_nm": 1030.1,
-    "remaining_to_fremantle_nm": 3221.5,
+    "hours_since_fix": 15.65,
+    "distance_from_fix_nm": 266.1,
+    "distance_from_durban_nm": 1048.9,
+    "remaining_to_fremantle_nm": 3202.5,
     "eta_at_17kn_utc": "2027-01-10T00:39:13Z",
     "eta_at_17kn_perth": "10 Jan 2027, 8:39am AWST",
-    "bearing_deg": 107.4,
+    "bearing_deg": 107.2,
     "capped_at_fremantle": false,
     "method": "Dead reckoning at 17 kn from the latest real AIS fix along the great circle from that fix to Fremantle, capped at Fremantle. Estimate only, not an AIS position.",
-    "label": "Estimated position (17 kn), 2 Jan 2027, 11:09am AWST",
+    "label": "Estimated position (17 kn), 2 Jan 2027, 12:16pm AWST",
     "path": [
       {
         "lat": -32.52921,
         "lon": 46.05273
       },
       {
-        "lat": -32.58769,
-        "lon": 46.24394
+        "lat": -32.59218,
+        "lon": 46.25868
       },
       {
-        "lat": -32.64588,
-        "lon": 46.43541
+        "lat": -32.65482,
+        "lon": 46.46492
       },
       {
-        "lat": -32.70378,
-        "lon": 46.62712
+        "lat": -32.71712,
+        "lon": 46.67145
       },
       {
-        "lat": -32.76139,
-        "lon": 46.81908
+        "lat": -32.77908,
+        "lon": 46.87826
       },
       {
-        "lat": -32.81871,
-        "lon": 47.01129
+        "lat": -32.8407,
+        "lon": 47.08537
       },
       {
-        "lat": -32.87573,
-        "lon": 47.20374
+        "lat": -32.90198,
+        "lon": 47.29276
       },
       {
-        "lat": -32.93246,
-        "lon": 47.39645
+        "lat": -32.96291,
+        "lon": 47.50043
       },
       {
-        "lat": -32.98889,
-        "lon": 47.5894
+        "lat": -33.02351,
+        "lon": 47.7084
       },
       {
-        "lat": -33.04502,
-        "lon": 47.78259
+        "lat": -33.08375,
+        "lon": 47.91664
       },
       {
-        "lat": -33.10086,
-        "lon": 47.97603
+        "lat": -33.14365,
+        "lon": 48.12517
       },
       {
-        "lat": -33.15639,
-        "lon": 48.16972
+        "lat": -33.2032,
+        "lon": 48.33399
       },
       {
-        "lat": -33.21163,
-        "lon": 48.36365
+        "lat": -33.26241,
+        "lon": 48.54309
       },
       {
-        "lat": -33.26656,
-        "lon": 48.55783
+        "lat": -33.32126,
+        "lon": 48.75247
       },
       {
-        "lat": -33.32119,
-        "lon": 48.75225
+        "lat": -33.37976,
+        "lon": 48.96214
       },
       {
-        "lat": -33.37552,
-        "lon": 48.94691
+        "lat": -33.4379,
+        "lon": 49.17208
       },
       {
-        "lat": -33.42955,
-        "lon": 49.14182
+        "lat": -33.4957,
+        "lon": 49.38231
       },
       {
-        "lat": -33.48327,
-        "lon": 49.33696
+        "lat": -33.55314,
+        "lon": 49.59282
       },
       {
-        "lat": -33.53668,
-        "lon": 49.53235
+        "lat": -33.61022,
+        "lon": 49.8036
       },
       {
-        "lat": -33.58979,
-        "lon": 49.72798
+        "lat": -33.66694,
+        "lon": 50.01467
       },
       {
-        "lat": -33.64259,
-        "lon": 49.92385
+        "lat": -33.7233,
+        "lon": 50.22601
       },
       {
-        "lat": -33.69507,
-        "lon": 50.11996
+        "lat": -33.77931,
+        "lon": 50.43763
       },
       {
-        "lat": -33.74725,
-        "lon": 50.31631
+        "lat": -33.83495,
+        "lon": 50.64952
       },
       {
-        "lat": -33.79912,
-        "lon": 50.5129
+        "lat": -33.89023,
+        "lon": 50.8617
       },
       {
-        "lat": -33.85068,
-        "lon": 50.70972
+        "lat": -33.94514,
+        "lon": 51.07414
       }
     ]
   },
