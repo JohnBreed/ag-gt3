@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2027-01-01T20:06:28Z",
-  "as_of_perth": "2 Jan 2027, 4:06am AWST",
+  "as_of_utc": "2027-01-01T22:40:23Z",
+  "as_of_perth": "2 Jan 2027, 6:40am AWST",
   "ship": {
     "name": "H\u00d6EGH TOKYO",
     "imo": "9285483",
@@ -42,15 +42,15 @@
     "wheels": "20-/21-Inch 911 GT3 forged Magnesium lightweight wheels, painted in Black (satin-gloss)"
   },
   "current": {
-    "ts_utc": "2027-01-01T20:06:28Z",
-    "perth": "2 Jan 2027, 4:06am AWST",
-    "lat": -32.96446,
-    "lon": 48.6519,
-    "cog": 98.0,
-    "sog_kn": 17.5,
+    "ts_utc": "2027-01-01T22:40:23Z",
+    "perth": "2 Jan 2027, 6:40am AWST",
+    "lat": -33.10462,
+    "lon": 49.56283,
+    "cog": 102.0,
+    "sog_kn": 18.2,
     "source": "shipinfo",
     "status": "Under way",
-    "area": "Indian Ocean, about 921 nautical miles east of Durban, south of Madagascar",
+    "area": "Indian Ocean, about 967 nautical miles east of Durban, south of Madagascar",
     "destination_ais": "ZADUR>AUFRE",
     "destination_name": "Fremantle",
     "destination_locode": "AUFRE"
@@ -21692,9 +21692,13 @@
         {
           "lat": -32.96446,
           "lon": 48.6519
+        },
+        {
+          "lat": -33.10462,
+          "lon": 49.56283
         }
       ],
-      "distance_nm": 9831.7
+      "distance_nm": 9878.3
     },
     "to_next_port": {
       "label": "Estimated connection to the route to Fremantle (not confirmed)",
@@ -21702,15 +21706,15 @@
       "source": "Estimated connection from the latest AIS position to the existing H\u00f6egh voyage 129 sea-lane to Fremantle; not confirmed. VesselFinder also returned a three-point predicted path directly to Fremantle, which is not confirmed.",
       "points": [
         {
-          "lat": -32.96446,
-          "lon": 48.6519
+          "lat": -33.10462,
+          "lon": 49.56283
         },
         {
           "lat": -35.5,
           "lon": 55.0
         }
       ],
-      "distance_nm": 349.9,
+      "distance_nm": 305.6,
       "confirmed": false
     },
     "onward_to_fremantle": {
@@ -21771,10 +21775,10 @@
     }
   },
   "distance": {
-    "travelled_nm": 9831.7,
-    "remaining_nm": 3389.6,
-    "total_nm": 13221.3,
-    "progress_pct": 74.4,
+    "travelled_nm": 9878.3,
+    "remaining_nm": 3345.3,
+    "total_nm": 13223.6,
+    "progress_pct": 74.7,
     "days_to_fremantle": 11,
     "remaining_is_estimate": true,
     "remaining_note": "Remaining distance is an estimate along a connection from the current position (not confirmed) and the remaining H\u00f6egh published voyage 129 route to Fremantle, then a short hop to Sausageworx Garage, Burswood."
@@ -21801,125 +21805,125 @@
     "source_hint": "Menu \u2192 Public \u2192 Expected Movements"
   },
   "estimate": {
-    "lat": -34.17876,
-    "lon": 53.2657,
-    "as_of_utc": "2027-01-02T10:20:39Z",
-    "as_of_perth": "2 Jan 2027, 6:20pm AWST",
-    "based_on_fix_utc": "2027-01-01T20:06:28Z",
-    "based_on_fix_perth": "2 Jan 2027, 4:06am AWST",
-    "based_on_fix_lat": -32.96446,
-    "based_on_fix_lon": 48.6519,
+    "lat": -34.32272,
+    "lon": 54.33398,
+    "as_of_utc": "2027-01-02T13:20:00Z",
+    "as_of_perth": "2 Jan 2027, 9:20pm AWST",
+    "based_on_fix_utc": "2027-01-01T22:40:23Z",
+    "based_on_fix_perth": "2 Jan 2027, 6:40am AWST",
+    "based_on_fix_lat": -33.10462,
+    "based_on_fix_lon": 49.56283,
     "speed_kn": 17.0,
-    "hours_since_fix": 14.24,
-    "distance_from_fix_nm": 242.0,
-    "distance_from_durban_nm": 1158.8,
-    "remaining_to_fremantle_nm": 3094.1,
-    "eta_at_17kn_utc": "2027-01-10T00:20:57Z",
-    "eta_at_17kn_perth": "10 Jan 2027, 8:20am AWST",
-    "bearing_deg": 106.2,
+    "hours_since_fix": 14.66,
+    "distance_from_fix_nm": 249.2,
+    "distance_from_durban_nm": 1212.5,
+    "remaining_to_fremantle_nm": 3040.7,
+    "eta_at_17kn_utc": "2027-01-10T00:12:00Z",
+    "eta_at_17kn_perth": "10 Jan 2027, 8:12am AWST",
+    "bearing_deg": 105.7,
     "capped_at_fremantle": false,
     "method": "Dead reckoning at 17 kn from the latest real AIS fix along the great circle from that fix to Fremantle, capped at Fremantle. Estimate only, not an AIS position.",
-    "label": "Estimated position (17 kn), 2 Jan 2027, 6:20pm AWST",
+    "label": "Estimated position (17 kn), 2 Jan 2027, 9:20pm AWST",
     "path": [
       {
-        "lat": -32.96446,
-        "lon": 48.6519
+        "lat": -33.10462,
+        "lon": 49.56283
       },
       {
-        "lat": -33.01844,
-        "lon": 48.84152
+        "lat": -33.159,
+        "lon": 49.75889
       },
       {
-        "lat": -33.07212,
-        "lon": 49.03138
+        "lat": -33.21306,
+        "lon": 49.9552
       },
       {
-        "lat": -33.12553,
-        "lon": 49.22147
+        "lat": -33.26682,
+        "lon": 50.15175
       },
       {
-        "lat": -33.17864,
-        "lon": 49.41178
+        "lat": -33.32027,
+        "lon": 50.34854
       },
       {
-        "lat": -33.23146,
-        "lon": 49.60233
+        "lat": -33.37341,
+        "lon": 50.54557
       },
       {
-        "lat": -33.28399,
-        "lon": 49.79311
+        "lat": -33.42624,
+        "lon": 50.74284
       },
       {
-        "lat": -33.33623,
-        "lon": 49.98412
+        "lat": -33.47876,
+        "lon": 50.94035
       },
       {
-        "lat": -33.38818,
-        "lon": 50.17535
+        "lat": -33.53096,
+        "lon": 51.1381
       },
       {
-        "lat": -33.43983,
-        "lon": 50.36682
+        "lat": -33.58284,
+        "lon": 51.33609
       },
       {
-        "lat": -33.49119,
-        "lon": 50.55851
+        "lat": -33.63442,
+        "lon": 51.53432
       },
       {
-        "lat": -33.54225,
-        "lon": 50.75042
+        "lat": -33.68567,
+        "lon": 51.73278
       },
       {
-        "lat": -33.59302,
-        "lon": 50.94257
+        "lat": -33.73661,
+        "lon": 51.93148
       },
       {
-        "lat": -33.64348,
-        "lon": 51.13494
+        "lat": -33.78723,
+        "lon": 52.13041
       },
       {
-        "lat": -33.69366,
-        "lon": 51.32753
+        "lat": -33.83752,
+        "lon": 52.32958
       },
       {
-        "lat": -33.74353,
-        "lon": 51.52035
+        "lat": -33.8875,
+        "lon": 52.52898
       },
       {
-        "lat": -33.7931,
-        "lon": 51.71339
+        "lat": -33.93716,
+        "lon": 52.72861
       },
       {
-        "lat": -33.84237,
-        "lon": 51.90666
+        "lat": -33.98649,
+        "lon": 52.92848
       },
       {
-        "lat": -33.89134,
-        "lon": 52.10015
+        "lat": -34.0355,
+        "lon": 53.12858
       },
       {
-        "lat": -33.94,
-        "lon": 52.29386
+        "lat": -34.08419,
+        "lon": 53.32891
       },
       {
-        "lat": -33.98837,
-        "lon": 52.48779
+        "lat": -34.13255,
+        "lon": 53.52947
       },
       {
-        "lat": -34.03642,
-        "lon": 52.68194
+        "lat": -34.18058,
+        "lon": 53.73026
       },
       {
-        "lat": -34.08418,
-        "lon": 52.87631
+        "lat": -34.22829,
+        "lon": 53.93127
       },
       {
-        "lat": -34.13162,
-        "lon": 53.0709
+        "lat": -34.27567,
+        "lon": 54.13251
       },
       {
-        "lat": -34.17876,
-        "lon": 53.2657
+        "lat": -34.32272,
+        "lon": 54.33398
       }
     ]
   },
