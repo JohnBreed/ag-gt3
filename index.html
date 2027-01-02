@@ -767,6 +767,15 @@
       return OFFSETS[id] || { dx: 0, dy: 0 };
     }
 
+    function estimateFor(v) {
+      const e = v && v.estimate;
+      if (!e || !Number.isFinite(Number(e.lat)) || !Number.isFinite(Number(e.lon))) return null;
+      if (e.lat === null || e.lon === null || e.lat === "" || e.lon === "") return null;
+      const cur = (v && v.current) || {};
+      if (e.based_on_fix_utc && cur.ts_utc && e.based_on_fix_utc !== cur.ts_utc) return null;
+      return e;
+    }
+
     function draw() {
       if (!voyage || !coasts || !svg) return;
       const view = VIEWS[viewId];
@@ -932,8 +941,64 @@
         "preserveAspectRatio": "xMidYMid meet"
       }, cg);
 
+      // Estimated position (dead reckoning at 17 kn), only while data.json has one
+      // based on the latest real fix.
+      let estHit = null;
+      const est = estimateFor(voyage);
+      if (est) {
+        const ep = project(est.lon, est.lat, view);
+        const from = project(cur.lon, cur.lat, view);
+        const path = Array.isArray(est.path) && est.path.length > 1 ? est.path :
+          [{ lat: cur.lat, lon: cur.lon }, { lat: est.lat, lon: est.lon }];
+        el("path", {
+          d: linePath(path, view),
+          fill: "none",
+          stroke: "#f3f1eb",
+          opacity: "0.75",
+          "stroke-width": (1.8 / scale).toFixed(3),
+          "stroke-dasharray": (3 / scale) + " " + (4 / scale),
+          "stroke-linecap": "round"
+        }, g);
+        if (inView(est.lat, est.lon, view)) {
+          const eg = el("g", { transform: "translate(" + ep.x + " " + ep.y + ")" }, g);
+          const star = [];
+          const R = 11, r0 = 4.8;
+          for (let i = 0; i < 10; i++) {
+            const rr = i % 2 === 0 ? R : r0;
+            const a = -Math.PI / 2 + i * Math.PI / 5;
+            star.push((i === 0 ? "M" : "L") + (rr * Math.cos(a)).toFixed(2) + "," + (rr * Math.sin(a)).toFixed(2));
+          }
+          el("path", {
+            d: star.join(" ") + " Z",
+            fill: "#d9dce1",
+            "fill-opacity": "0.55",
+            stroke: "#f3f1eb",
+            "stroke-width": 1.4,
+            "stroke-dasharray": "3 2",
+            "stroke-linejoin": "round"
+          }, eg);
+          const estLabel = "Estimated position (17 kn), " + String(est.as_of_perth || "");
+          // Put the label below the star, unless the real fix is just below it.
+          const below = !(from.y > ep.y && Math.abs(from.x - ep.x) < 60 && from.y - ep.y < 40);
+          const lab = el("text", {
+            x: 0, y: below ? R + 15 : -(R + 8),
+            "text-anchor": "middle",
+            fill: "#d9dce1",
+            "font-family": "ui-sans-serif, system-ui, sans-serif",
+            "font-size": 11,
+            "font-style": "italic",
+            "paint-order": "stroke",
+            stroke: "#101114",
+            "stroke-width": 3
+          }, eg);
+          lab.textContent = estLabel;
+          estHit = { x: ep.x, y: ep.y, est: est, label: "Estimated position (17 kn), " + (est.as_of_perth || "") };
+        }
+      }
+
       draw.hits = {
         ship: ship,
+        estimate: estHit,
         locals: localHits,
         ports: voyage.ports.filter(function (p) { return inView(p.lat, p.lon, view); })
       };
@@ -1012,6 +1077,21 @@
         };
         draw();
         return;
+      }
+      if (hits.estimate) {
+        const h = hits.estimate;
+        const dxe = world.x - h.x, dye = world.y - h.y;
+        const dxf = world.x - hits.ship.x, dyf = world.y - hits.ship.y;
+        if (dxe * dxe + dye * dye <= hitR * hitR * 4 && dxe * dxe + dye * dye < dxf * dxf + dyf * dyf) {
+          const e = h.est;
+          const lines = [fmtCoord(Number(e.lat), Number(e.lon))];
+          if (e.distance_from_durban_nm != null) lines.push("About " + Math.round(Number(e.distance_from_durban_nm)).toLocaleString("en-US") + " nm from Durban");
+          if (e.remaining_to_fremantle_nm != null) lines.push("About " + Math.round(Number(e.remaining_to_fremantle_nm)).toLocaleString("en-US") + " nm to Fremantle");
+          lines.push("Dead reckoning at 17 kn from the " + (e.based_on_fix_perth || "latest") + " fix. Not an AIS position.");
+          popup = { x: h.x, y: h.y, title: h.label, lines: lines };
+          draw();
+          return;
+        }
       }
       for (let i = 0; i < hits.locals.length; i++) {
         const h = hits.locals[i];
@@ -1333,7 +1413,26 @@
         strong.textContent = title;
         calloutEl.replaceChildren(strong, document.createTextNode("\n      " + bannerText + "\n    "));
       }
-      if (statusEl) statusEl.textContent = statusText;
+      const est = estimateFor(voyage);
+      let estimateText = "";
+      if (est && !arrivedFre && !left && !berthedFre && !anchoredFre) {
+        const fmtNm = function (v) {
+          return v === null || v === undefined || v === "" || !Number.isFinite(Number(v)) ? null :
+            Math.round(Number(v)).toLocaleString("en-US");
+        };
+        const fromDurban = fmtNm(est.distance_from_durban_nm);
+        const toFre = fmtNm(est.remaining_to_fremantle_nm);
+        const parts = [];
+        if (fromDurban !== null) parts.push("about " + fromDurban + " nm from Durban");
+        if (toFre !== null) parts.push(toFre + " nm to Fremantle");
+        if (parts.length) {
+          const fixTime = String(est.based_on_fix_perth || "").replace(/^\d{1,2} [A-Za-z]{3,9} \d{4},\s*/, "").replace(/\s*AWST$/, "");
+          const asOf = est.as_of_perth ? " as of " + est.as_of_perth : "";
+          estimateText = "Estimated now" + asOf + ": " + parts.join(", ") +
+            " (dead reckoning at 17 kn from the " + (fixTime ? fixTime + " " : "latest ") + "fix).";
+        }
+      }
+      if (statusEl) statusEl.textContent = join([statusText, estimateText]);
     }
 
     function fillPage() {
